@@ -25,7 +25,7 @@ social: true # includes social icons at the bottom of the page
       }
 </script>
   
-<p style="text-align: center;"><i> ~~ I like to Observe. Look for Patterns. Ponder over these Generalizations. Try to Refute them. <br> &nbsp;&nbsp; Or otherwise prove their Validity. And re-image their Applications in alternate spheres ~~  </i></p>
+<p style="text-align: center;"><i> ~~ <br> I like to Observe. Look for Patterns. Ponder over these Generalizations. Try to Refute them. <br> &nbsp;&nbsp; Or otherwise prove their Validity. And re-image their Applications in alternate spheres <br> ~~  </i></p>
 
 
 I am a PhD student in the Machine Learning Department at Carnegie Mellon Univeristy, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. <a href="javascript:dropdown('previously');">Previously,</a>
