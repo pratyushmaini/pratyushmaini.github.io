@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>CMU/DatologyAI</a>. 📍70% Pitt.; 20% Cali, 10% Delhi. Contacts. Moto. Etc.
+subtitle: <a href='#'>CMU/DatologyAI</a>. 📍70% Pitt.; 20% Cali; 10% Delhi.
 
 profile:
   align: right
