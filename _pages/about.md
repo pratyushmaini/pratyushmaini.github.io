@@ -2,27 +2,27 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>CMU/DatologyAI</a>. 📍70% Pitt.; 20% Cali; 10% Delhi.
+subtitle: <a href='#'>CMU/DatologyAI</a>. 📍70% Pitt. 20% Cali 10% Delhi
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p📍70% Pitt.; 20% Cali; 10% Delhi</p>
+    <p📍70% Pitt. 20% Cali 10% Delhi</p>
 
-news: true # includes a list of news items
+news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
 <script>
-      function dropdown(divID) {
-          var item = document.getElementById(divID);
-          if (item) {
-              item.className=(item.className=='hidden')?'unhidden':'hidden';
-          }
+  function dropdown(divID) {
+      var item = document.getElementById(divID);
+      if (item) {
+          item.classList.toggle('hidden');
       }
+  }
 </script>
   
 <p style="text-align: center;"><i> ~~ <br> I like to Observe. Look for Patterns. Ponder over these Generalizations. Try to Refute them. <br> &nbsp;&nbsp; Or otherwise prove their Validity. And re-image their Applications in alternate spheres <br> ~~  </i></p>
@@ -52,11 +52,15 @@ Pratyush is a Ph.D. student in the Machine Learning Department at Carnegie Mello
 
 Talks  
 -----
+- September 2024: Guest Lecture on Data Curation @ [CMU-10605](https://10605.github.io/)
 - August 2024: LLM Dataset Inference @ [Private-NLP, ACL 2024]()
 - August 2024: Rethink Memorization with Adversarial Compression @ [CONDA Workshop, ACL 2024]() (Best Paper Talk)
 - August 2024: LLM Dataset Inference @ Google Privacy Seminar
 - June 2024: Rephrasing The Web @ [Princeton NLP Group](https://princeton-nlp.github.io/)
+- May 2024: Scaling Laws for Data Filtering @ [Data Problems for Foundation Models, ICLR 2024](https://sites.google.com/view/dpfm-iclr24/)
+- May 2024: TOFU (Unlearning) @ [Secure and Trustworthy LLM Workshop, ICLR 2024](https://set-llm.github.io/)
 - April 2024: TOFU @ [Responsible AI Reading Group at AWS](https://www.amazon.science/tag/responsible-ai)
+- April 2024: Scaling Laws for Data Filtering @ [Bethge Lab, Tübingen](https://bethgelab.org/)
 - April 2024: Rephrasing The Web @ [Together AI Research Group](https://www.together.ai/research)
 - March 2024: Rephrasing The Web @ [Sambanova Research Group](https://sambanova.ai/blog/accurate-models-at-blazing-speed)
 - February 2024: Can Neural Network Memorization be Localized @ [ML PDG Karlsruhe](http://ml-ka.slack.com/)
@@ -66,10 +70,38 @@ Talks
 - June 2022: Characterizing Datapoints via Second-split Forgetting @ SCIS ICML 2022
 
 
-
 Publications
 -----
-(12) [Scaling Laws for Data Filtering—Data Curation cannot be Compute Agnostic](https://arxiv.org/abs/2404.07177){:target="_blank"}   
+(15) [Understanding Hallucinations in Diffusion Models through Mode Interpolation](https://arxiv.org/abs/2406.09358){:target="_blank"}   
+*Sumukh Aithal, Pratyush Maini, Zack Lipton, Zico Kolter*  
+DMLR @ International Conference on Machine Learning (**ICML**) 2024 ![](https://img.shields.io/badge/-workshop-blue)  
+<a href="javascript:dropdown('hallucinations-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2406.09358){:target="_blank"} | <a href="javascript:dropdown('hallucinations-cite');">Citation</a>     
+<div id="hallucinations-tldr" class="hidden"><b>TLDR:</b> This paper investigates hallucinations in diffusion models, specifically by exploring mode interpolation techniques.<br><br>
+</div>
+
+(14) [LLM Dataset Inference: Did you train on my dataset?](https://arxiv.org/abs/2406.06443){:target="_blank"}   
+*Pratyush Maini\*, Hengrui Jia\*, Nicolas Papernot, Adam Dziedzic*  
+Oral @ Private NLP Workshop, ACL 2024 ![](https://img.shields.io/badge/-workshop-blue) ![](https://img.shields.io/badge/-oral-red)   
+<a href="javascript:dropdown('llm-inference-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2406.06443){:target="_blank"} | <a href="javascript:dropdown('llm-inference-cite');">Citation</a>     
+<div id="llm-inference-tldr" class="hidden"><b>TLDR:</b> This work addresses the challenge of determining whether a large language model was trained on specific datasets, presenting a novel dataset inference technique.<br><br>
+</div>
+
+(13) [Rethinking LLM Memorization through the Lens of Adversarial Compression](https://arxiv.org/abs/2404.15146){:target="_blank"}   
+*Avi Schwarzschild\*, Zhili Feng\*, Pratyush Maini, Zack Lipton, Zico Kolter*  
+Best Paper @ Data Contam Workshop, ACL 2024 ![](https://img.shields.io/badge/-workshop-blue) ![](https://img.shields.io/badge/-best_paper_award-red)  
+<a href="javascript:dropdown('llm-mem-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2404.15146){:target="_blank"} | <a href="javascript:dropdown('llm-mem-cite');">Citation</a>     
+<div id="llm-mem-tldr" class="hidden"><b>TLDR:</b> This paper explores adversarial compression as a lens to investigate LLM memorization, proposing techniques to rethink current assumptions.<br><br>
+</div>
+
+(12) [TOFU: A Task of Fictitious Unlearning for LLMs](https://locuslab.github.io/tofu/){:target="_blank"}   
+*Pratyush Maini\*, Zhili Feng\*, Avi Schwarzschild\*, Zack Lipton, Zico Kolter*  
+Set-LLM @ ICLR 2024 ![](https://img.shields.io/badge/-workshop-blue) ![](https://img.shields.io/badge/-oral-red)  
+**COLM** 2024 (Conference on Language Modeling) ![](https://img.shields.io/badge/-conference-brightgreen)   
+<a href="javascript:dropdown('tofu-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2401.06121){:target="_blank"} | [Website](https://locuslab.github.io/tofu/){:target="_blank"} | <a href="javascript:dropdown('tofu-cite');">Citation</a>     
+<div id="tofu-tldr" class="hidden"><b>TLDR:</b> Synthetic data benchmark designed to facilitate unlearning tasks in large language models (LLMs).<br><br>
+</div>
+
+(11) [Scaling Laws for Data Filtering—Data Curation cannot be Compute Agnostic](https://arxiv.org/abs/2404.07177){:target="_blank"}   
 *Sachin Goyal\*, Pratyush Maini\*, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter*   
 **CVPR** 2024 ![](https://img.shields.io/badge/-conference-brightgreen)   
 Data Problems for Foundation Models (**ICLR**) 2024 ![](https://img.shields.io/badge/-workshop-blue) ![](https://img.shields.io/badge/-best_paper_award-red)   
@@ -85,7 +117,7 @@ Data Problems for Foundation Models (**ICLR**) 2024 ![](https://img.shields.io/b
   year={2024}
 }</pre></div>   
 
-(11) [Rephrasing the Web: A Recipe for Compute & Data-Efficient Language Modeling](https://huggingface.co/papers/2401.16380){:target="_blank"}   
+(10) [Rephrasing the Web: A Recipe for Compute & Data-Efficient Language Modeling](https://huggingface.co/papers/2401.16380){:target="_blank"}   
 *Pratyush Maini\*, Skyler Seto\*, He Bai, David Grangier, Yizhe Zhang, Navdeep Jaitly*   
 <a href="javascript:dropdown('rephrase-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2401.16380){:target="_blank"} | <a href="javascript:dropdown('rephrase-cite');">Citation</a>     
 <div id="rephrase-tldr" class="hidden"><b>TLDR:</b> You can train 3x faster and with upto 10x lesser data with just synthetic rephrases of the web!<br><br>
@@ -99,21 +131,6 @@ Data Problems for Foundation Models (**ICLR**) 2024 ![](https://img.shields.io/b
   year={2024}
 }</pre></div>   
 
-(10) [TOFU: A Task of Fictitious Unlearning for LLMs](https://locuslab.github.io/tofu/){:target="_blank"}   
-*Pratyush Maini\*, Zhili Feng\*, Avi Schwarzschild\*, Zachary C. Lipton, J. Zico Kolter*   
-Set-LLM @ ICLR 2024 ![](https://img.shields.io/badge/-workshop-blue)  ![](https://img.shields.io/badge/-oral-red)   
-<a href="javascript:dropdown('tofu-drop-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2401.06121){:target="_blank"} | [Website](https://locuslab.github.io/tofu/){:target="_blank"}  | <a href="javascript:dropdown('tofu-drop');">Citation</a>     
-<div id="tofu-drop-tldr" class="hidden"><b>TLDR:</b> Synthetic data benchmark for machine unlearning for LLMs
-<br><br> </div>
-
-<div id="tofu-drop" class="hidden">
-<pre>@misc{tofu2024,
-      title={TOFU: A Task of Fictitious Unlearning for LLMs}, 
-      author={Pratyush Maini and Zhili Feng and Avi Schwarzschild and Zachary C. Lipton and J. Zico Kolter},
-      year={2024},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG}
-}</pre></div>   
 
 (9) [Can Neural Network Memorization be Localized?](https://pratyushmaini.github.io/mem_web/){:target="_blank"}   
 *Pratyush Maini, Michael Curtis Mozer, Hanie Sedghi, Zachary Chase Lipton, J Zico Kolter, Chiyuan Zhang*   
@@ -290,7 +307,7 @@ International Conference on Machine Learning (**ICML**) 2020 ![](https://img.shi
 Academic Service
 ---
 Reviewer for:   
-*ML:* **NeurIPS** 2022, 2021, 2020*; **ICLR** 2022 (Highlighted Reviewer), 2021\*; **ICML** 2022    
+*ML:* **NeurIPS** 2020-24*; **ICLR** 2021-24, 2022 (Highlighted Reviewer)\*; **ICML** 2022-24    
 *NLP:* **NAACL** 2021; **EMNLP** 2022, 2021   
 *Others:* **IEEE S&P** 2021*, **CVPR** 2022, **AISTATS** 2022   
 
