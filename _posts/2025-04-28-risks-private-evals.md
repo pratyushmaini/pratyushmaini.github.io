@@ -317,6 +317,6 @@ Our experiments underscore the critical impact of evaluator bias in private lang
 
 We would like to thank [Zack Lipton](https://www.zacharylipton.com/), [Zico Kolter](https://zicokolter.com/), [Aditya Grover](https://aditya-grover.github.io/), [Kai-Wei Chang](https://web.cs.ucla.edu/~kwchang/), and [Ashima Suvarna](https://asuvarna31.github.io/) for their valuable feedback and discussions that helped shape this blog post.
 
-Fun fact: This blog post was discussed during a ride in the Pacific Northwest, North Cascades after CVPR in June 2024. Special thanks to Gantavya Bhatt for driving us around. Here is proof of the beautiful scenery we enjoyed during our discussions:
+Fun fact: This blog was born in a car somewhere in the North Cascades, post-CVPR 2024. Thank Gantavya Bhatt for keeping his eyes on the road while we debated AI bias. The view wasn't bad either:
 
 {% include figure.html path="assets/img/2025-04-28-risks-private-evals/pnw.png" class="img-fluid" %}
