@@ -1,19 +1,19 @@
 ---
 layout: distill
 title: "Peeking Behind Closed Doors: Risks of LLM Evaluation by Private Data Curators"
-description: A critical examination of the risks and challenges posed by private evaluators (like ScaleAI) in the LLM landscape, highlighting financial incentives, conflicts of interest, and evaluation biases even when acting in good faith.
-date: 2024-11-22
+description: A critical examination of the risks and challenges posed by private evaluators (for example ScaleAI) in the LLM landscape, highlighting financial incentives, conflicts of interest, and prevalence of evaluation biases even when acting in good faith.
+date: 2024-11-27
 
 
 authors:
   - name: Hritik Bansal
     url: "https://sites.google.com/view/hbansal"
     affiliations:
-      name: University of California, Los Angeles
+      name: UCLA
   - name: Pratyush Maini
     url: "http://pratyushmaini.github.io/"
     affiliations:
-      name: Carnegie Mellon University & DatologyAI
+      name: CMU & DatologyAI
 
 bibliography: 2025-04-28-risks-private-evals.bib
 
