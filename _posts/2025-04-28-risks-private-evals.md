@@ -35,6 +35,7 @@ toc:
  - name: 4. Conclusion
 ---
 
+
 ## 0. Abstract
 
 
@@ -99,7 +100,7 @@ Companies specializing in data curation and evaluation have begun establishing t
 {% include figure.html path="assets/img/2025-04-28-risks-private-evals/risks-private-evals.png" class="img-fluid" %}
 <!-- left align caption -->
 <div class="caption" style="text-align: left;">
-    Illustration of private evaluation pipeline showing the relationship between data curators, annotators, and model developers. The dual role of data curators in providing training data and evaluating models can introduce biases.
+    Illustration of private evaluation pipeline showing the relationship between data curators, annotators, and model developers. The dual role of data curators in providing training data and evaluating models can introduce biases. NOTE: The leaderboard is only for represenatation purposes. We don't see this effect in the current SEAL rankings.
 </div>
 
 
