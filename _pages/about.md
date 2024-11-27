@@ -105,8 +105,7 @@ author={Pratyush Maini and Hengrui Jia and Nicolas Papernot and Adam Dziedzic},
 booktitle={The Thirty-eighth Annual Conference on Neural Information Processing Systems},
 year={2024},
 url={https://openreview.net/forum?id=Fr9d1UMc37}
-}
-</pre></div>
+}</pre></div>
 
 (13) [Rethinking LLM Memorization through the Lens of Adversarial Compression](https://arxiv.org/abs/2404.15146){:target="_blank"}   
 *Avi Schwarzschild\*, Zhili Feng\*, Pratyush Maini, Zack Lipton, Zico Kolter*  
