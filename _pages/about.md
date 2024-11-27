@@ -100,7 +100,7 @@ Oral @ Private NLP Workshop, ACL 2024 ![](https://img.shields.io/badge/-workshop
 <div id="llm-inference-cite" class="hidden">
 <pre>@inproceedings{
 maini2024llm,
-title={{LLM} Dataset Inference: Did you train on my dataset?},
+title={LLM Dataset Inference: Did you train on my dataset?},
 author={Pratyush Maini and Hengrui Jia and Nicolas Papernot and Adam Dziedzic},
 booktitle={The Thirty-eighth Annual Conference on Neural Information Processing Systems},
 year={2024},
