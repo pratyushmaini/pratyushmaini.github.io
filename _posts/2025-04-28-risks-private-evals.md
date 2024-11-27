@@ -1,13 +1,19 @@
 ---
 layout: distill
 title: "Peeking Behind Closed Doors: Risks of LLM Evaluation by Private Data Curators"
-description: A critical examination of the risks and challenges posed by private evaluations in the LLM landscape, highlighting financial incentives, conflicts of interest, and evaluation biases.
+description: A critical examination of the risks and challenges posed by private evaluators (like ScaleAI) in the LLM landscape, highlighting financial incentives, conflicts of interest, and evaluation biases even when acting in good faith.
 date: 2024-11-22
 
 
 authors:
- - name: Anonymous
-
+  - name: Hritik Bansal
+    url: "https://sites.google.com/view/hbansal"
+    affiliations:
+      name: University of California, Los Angeles
+  - name: Pratyush Maini
+    url: "http://pratyushmaini.github.io/"
+    affiliations:
+      name: Carnegie Mellon University & DatologyAI
 
 bibliography: 2025-04-28-risks-private-evals.bib
 
@@ -307,3 +313,18 @@ Our experiments underscore the critical impact of evaluator bias in private lang
 
 - **Need for Independent Evaluation**: To ensure fair assessments, it's crucial to separate the entities involved in model training from those conducting evaluations.
 - **Transparency and Disclosure**: Organizations should disclose potential conflicts of interest and the methodologies used in evaluations to maintain credibility.
+
+
+---
+
+<!-- Acknowledgements -->
+<!-- zack lipton, zico kolter, aditya grover, kai wei chang, ashima suvarna,  -->
+<!-- fun fact : discussed during ride in PNW north cascade. thanks to gantavya bhatt for driving us -->
+<!-- include image: pnw.png -->
+## Acknowledgements
+
+We would like to thank [Zack Lipton](https://www.zacharylipton.com/), [Zico Kolter](https://zicokolter.com/), [Aditya Grover](https://aditya-grover.github.io/), [Kai-Wei Chang](https://web.cs.ucla.edu/~kwchang/), and [Ashima Suvarna](https://asuvarna31.github.io/) for their valuable feedback and discussions that helped shape this blog post.
+
+Fun fact: This blog post was discussed during a ride in the Pacific Northwest, North Cascades after CVPR in June 2024. Special thanks to Gantavya Bhatt for driving us around. Here is proof of the beautiful scenery we enjoyed during our discussions:
+
+{% include figure.html path="assets/img/2025-04-28-risks-private-evals/pnw.png" class="img-fluid" %}
