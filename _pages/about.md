@@ -56,7 +56,7 @@ Talks
 - September 2024: Guest Lecture on Data Curation @ [CMU-10605](https://10605.github.io/)
 - August 2024: LLM Dataset Inference @ [Private-NLP, ACL 2024]()
 - August 2024: Rethinking Memorization with Adversarial Compression @ [CONDA Workshop, ACL 2024]() (Best Paper Talk)
-- August 2024: LLM Dataset Inference @ Google Privacy Seminar
+- August 2024: LLM Dataset Inference @ Google Privacy Seminar. [Youtube Link](https://youtu.be/27CsPDM6pfo?si=aMVOB2C9vxpeWuus)
 - June 2024: Rephrasing The Web @ [Princeton NLP Group](https://princeton-nlp.github.io/)
 - May 2024: Scaling Laws for Data Filtering @ [Data Problems for Foundation Models, ICLR 2024](https://sites.google.com/view/dpfm-iclr24/)
 - May 2024: TOFU (Unlearning) @ [Secure and Trustworthy LLM Workshop, ICLR 2024](https://set-llm.github.io/)
