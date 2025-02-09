@@ -221,7 +221,7 @@ To calculate self-bias, we use the formula:
 
 
 $$
-\text{Self Bias}_A = \frac{\text{(Judge A Prefers } M_A - \text{Judge B Prefers } M_A\text{)}}{\text{Average # of Preferences by Judges A and B for } M_A} \times 100
+\text{Self Bias}_A = \frac{\text{(Judge A Prefers } M_A - \text{Judge B Prefers } M_A\text{)}}{\text{Sum of Preferences by Judges A and B for } M_A} \times 100
 $$
 
 
@@ -230,7 +230,7 @@ $$
 
 
 $$
-\text{Self Bias (Claude)} = \frac{(489 - 396)}{\frac{489 + 396}{2}} \times 100 \approx 21.02\%
+\text{Self Bias (Claude)} = \frac{(489 - 396)}{(489 + 396)} \times 100 \approx 10.51\%
 $$
 
 
@@ -238,7 +238,7 @@ $$
 
 
 $$
-\text{Self Bias (GPT-4)} = \frac{(407 - 314)}{\frac{407 + 314}{2}} \times 100 \approx 25.80\%
+\text{Self Bias (GPT-4)} = \frac{(407 - 314)}{(407 + 314)} \times 100 \approx 12.90\%
 $$
 
 
