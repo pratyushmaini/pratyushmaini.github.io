@@ -59,7 +59,7 @@ Talks
 - August 2024: LLM Dataset Inference @ Google Privacy Seminar. [Youtube Link](https://youtu.be/27CsPDM6pfo?si=aMVOB2C9vxpeWuus)
 - June 2024: Rephrasing The Web @ [Princeton NLP Group](https://princeton-nlp.github.io/)
 - May 2024: Scaling Laws for Data Filtering @ [Data Problems for Foundation Models, ICLR 2024](https://sites.google.com/view/dpfm-iclr24/). [Video](https://tinyurl.com/scaling-laws-data-filtering)    
-- May 2024: TOFU (Unlearning) @ [Secure and Trustworthy LLM Workshop, ICLR 2024](https://set-llm.github.io/)
+- May 2024: TOFU (Unlearning) @ [Secure and Trustworthy LLM Workshop, ICLR 2024](https://set-llm.github.io/). [Video](https://tinyurl.com/tofu-talk-pratyush)   
 - April 2024: TOFU @ [Responsible AI Reading Group at AWS](https://www.amazon.science/tag/responsible-ai)
 - April 2024: Scaling Laws for Data Filtering @ [Bethge Lab, Tübingen](https://bethgelab.org/)
 - April 2024: Rephrasing The Web @ [Together AI Research Group](https://www.together.ai/research)
