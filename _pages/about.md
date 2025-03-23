@@ -354,12 +354,12 @@ Findings of the Association for Computational Linguistics: EMNLP 2020 (**EMNLP**
 
 <!-- ##  Academic Service
 
-Reviewer for:  
-_ML:_ **NeurIPS** 2020-2024\*; **ICLR** 2021-2024 (Highlighted Reviewer in 2022)\*; **ICML** 2022-2024  
-_NLP:_ **NAACL** 2021; **EMNLP** 2021, 2022  
+Reviewer for:
+_ML:_ **NeurIPS** 2020-2024\*; **ICLR** 2021-2024 (Highlighted Reviewer in 2022)\*; **ICML** 2022-2024
+_NLP:_ **NAACL** 2021; **EMNLP** 2021, 2022
 _Others:_ **IEEE S&P** 2021\*, **CVPR** 2022, **AISTATS** 2022
 
---- 
+---
 
 \* = external reviewer -->
 
