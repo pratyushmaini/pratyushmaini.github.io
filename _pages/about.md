@@ -1,5 +1,5 @@
 ---
-layout: about
+layout: about_with_top_social
 title: about
 permalink: /
 subtitle: <a href='#'>Carnegie Mellon University / DatologyAI</a>
@@ -11,8 +11,9 @@ profile:
   more_info: >
     <p>📍 70% Pitt. | 20% Cali | 10% Delhi</p>
 
-news: false # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+news: true # includes a list of news items
+selected_papers: false # includes a list of papers marked as "selected={true}"
+latest_posts: true  # includes a list of the newest posts
 social: true # includes social icons at the bottom of the page
 ---
 
@@ -261,7 +262,7 @@ Workshop on Dataset Curation and Security (**WDCS**) at **NeurIPS** 2020 ![](htt
 <div id="di-tldr" class="hidden"><b>TLDR:</b><ol>
 		<li>Dataset Inference (DI) resolves model ownership without the need for retraining and does not trade off with task accuracy.</li>
 		<li>We prove that the success of Membership Inference decreases as overfitting reduces, whereas DI is independent of overfitting.</li>
-		<li>We introduce a new method for black-box ownership resolution that requires less than 50 private training points from the victim’s dataset.</li>
+		<li>We introduce a new method for black-box ownership resolution that requires less than 50 private training points from the victim's dataset.</li>
 	</ol>
 <br><br> </div>
 
@@ -281,7 +282,7 @@ Workshop on Dataset Curation and Security (**WDCS**) at **NeurIPS** 2020 ![](htt
 *Jean-Baptiste Truong\*, Pratyush Maini\*, Robert Walls, Nicolas Papernot*   
 Conference on Computer Vision and Pattern Recognition (**CVPR**) 2021 ![](https://img.shields.io/badge/-conference-brightgreen)    
 <a href="javascript:dropdown('dfme-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2011.14779){:target="_blank"} | [Code](https://github.com/cake-lab/datafree-model-extraction){:target="_blank"} | [Poster](files/DFME/DFME_Poster.pdf){:target="_blank"} | <a href="javascript:dropdown('dfme-cite');">Citation</a>     
-<div id="dfme-tldr" class="hidden"><b>TLDR:</b> We analyze the importance of similarity between surrogate & victim datasets for the success of model stealing attacks and develop a method to steal ML models with zero knowledge of the victim’s training data.<br><br> </div>
+<div id="dfme-tldr" class="hidden"><b>TLDR:</b> We analyze the importance of similarity between surrogate & victim datasets for the success of model stealing attacks and develop a method to steal ML models with zero knowledge of the victim's training data.<br><br> </div>
 <div id="dfme-cite" class="hidden">
 <pre>@inproceedings{truong2021data,
 	title={Data-Free Model Extraction},
