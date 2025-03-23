@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>📍 70% Pitt. | 20% Cali | 10% Delhi</p>
 
-news: true # includes a list of news items
+news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 latest_posts: true  # includes a list of the newest posts
 social: true # includes social icons at the bottom of the page
@@ -346,7 +346,7 @@ Findings of the Association for Computational Linguistics: EMNLP 2020 (**EMNLP**
 \* = equal contribution
 
 
-Academic Service
+<!-- Academic Service
 ---
 Reviewer for:   
 *ML:* **NeurIPS** 2020-2024\*; **ICLR** 2021-2024 (Highlighted Reviewer in 2022)\*; **ICML** 2022-2024    
@@ -354,6 +354,6 @@ Reviewer for:
 *Others:* **IEEE S&P** 2021\*, **CVPR** 2022, **AISTATS** 2022   
 
 -----
-\* = external reviewer
+\* = external reviewer -->
 
 ---

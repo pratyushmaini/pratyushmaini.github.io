@@ -9,6 +9,7 @@ nav_order: 4
 
 ## Instructor Experience
 
+
 **Data Privacy, Memorization and Copyright in Generative AI (10-799)**  
 *Instructor, Fall 2024, Carnegie Mellon University*  
 
@@ -20,6 +21,7 @@ A graduate-level course exploring the intersection of privacy, memorization, and
 
 ## Teaching Assistant Experience
 
+
 **Machine Learning Ethics and Society (10-713)**  
 *Teaching Assistant, Fall 2023, Carnegie Mellon University*  
 - Designed and evaluated assignments focusing on ethical considerations in machine learning
@@ -28,7 +30,7 @@ A graduate-level course exploring the intersection of privacy, memorization, and
 - Helped students with course material and projects
 
 **Convex Optimization (10-725)**  
-*Teaching Assistant, Spring 2024, Carnegie Mellon University*  
+*Teaching Assistant, Fall 2023, Carnegie Mellon University*  
 - Assisted in course development and assignment design
 - Conducted weekly recitation sessions
 - Graded assignments and exams
@@ -36,17 +38,17 @@ A graduate-level course exploring the intersection of privacy, memorization, and
 
 
 **Introduction to Artificial Intelligence (COL333/COL673)**  
-*Teaching Assistant, Fall 2019, Indian Institute of Technology, Delhi*  
+*Teaching Assistant, Fall 2019, Indian Institute of Technology Delhi*  
 - Designed and evaluated assignments
 - Checked exam answer scripts
 - Developed the Cannon-AI bot for assignment management
 - Organized and managed three round-robin tournaments for course participants
 
 [Course Website](http://www.cse.iitd.ac.in/~mausam/courses/col333/autumn2019/)  
-[Cannon-AI Bot Assignment](https://github.com/goelShashank007/Cannon-AI)
+[Cannon-AI Bot](https://github.com/goelShashank007/Cannon-AI)
 
 **Data Structures and Algorithms (COL106)**  
-*Teaching Assistant, Spring 2019, Indian Institute of Technology, Delhi*  
+*Teaching Assistant, Spring 2020, Indian Institute of Technology Delhi*  
 - Conducted lab sessions
 - Designed and evaluated assignments
 - Checked exam answer scripts
@@ -54,7 +56,7 @@ A graduate-level course exploring the intersection of privacy, memorization, and
 [Course Website](http://www.cse.iitd.ac.in/~srikanta/course/col106-2020/)
 
 **Introduction to Computer Science (COL100)**  
-*Academic Mentor, Spring 2018, Indian Institute of Technology, Delhi*  
+*Academic Mentor, Spring 2018, Indian Institute of Technology Delhi*  
 - Conducted bi-weekly doubt clearing sessions
 - Built foundation for Ocaml and Matlab programming
 - Mentored first-year students in both Ocaml and Matlab groups
