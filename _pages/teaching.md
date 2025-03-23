@@ -62,5 +62,3 @@ _Academic Mentor, Spring 2018, Indian Institute of Technology Delhi_
 - Conducted bi-weekly doubt clearing sessions
 - Built foundation for Ocaml and Matlab programming
 - Mentored first-year students in both Ocaml and Matlab groups
-
-[Course Website (Matlab Group)](http://karnali.cse.iitd.ac.in/drupal/?q=node/41)
