@@ -18,12 +18,15 @@ group :jekyll_plugins do
     gem 'jekyll-toc'
     gem 'jekyll-twitter-plugin'
     gem 'jemoji'
-    gem 'mini_racer'
+    # gem 'mini_racer'  # Temporarily disabled due to installation issues
     gem 'unicode_utils'
     gem 'webrick'
+    gem 'csv'  # Required for Jekyll
+    gem 'logger'  # Required for Jekyll
+    gem 'observer'  # Required for Jekyll
 end
 group :other_plugins do
     gem 'css_parser'
-    gem 'feedjira'
-    gem 'httparty'
+    gem 'feedjira'  # Required for external-posts.rb plugin
+    gem 'httparty'  # Required for external-posts.rb plugin
 end

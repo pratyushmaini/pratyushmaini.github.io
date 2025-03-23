@@ -1043,11 +1043,37 @@ nav[data-toggle="toc"] {
 
 /* small screens */
 @media (max-width: 576px) {
-  /* override stickyness so that the navigation does not follow scrolling */
-  nav[data-toggle="toc"] {
-    visibility: hidden;
-    height: 0;
-    top: 0;
+  .profile {
+    width: 100%;  // Full width on mobile
+    margin: 0 auto;  // Center it
+    
+    img {
+      max-width: 200px;  // Limit image size
+      margin: 0 auto;
+      display: block;
+    }
+  }
+
+  .navbar {
+    padding: 0.5rem;
+    
+    .navbar-nav {
+      padding: 0.5rem 0;
+    }
+    
+    .nav-item {
+      padding: 0.5rem 0;
+      text-align: center;
+    }
+  }
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .post-list {
+    padding: 0;
   }
 }
 
