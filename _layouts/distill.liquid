@@ -1,45 +1,43 @@
 <!doctype html>
 <html>
-<script>
- let thunk = () => {
-   let trimIt = (e) => e.trim();
-   let getText = (e) => e.innerText;
-   let splitNameAndFamilyName = (e) => {
-     // Remove asterisks and trim whitespace
-     let cleanName = e.replace(/\*/g, '').trim();
-     let splitted = cleanName.split(" ");
-     
-     let fnames = splitted.slice(0, -1).join(" ");
-     let lname = splitted.at(-1);
+  <script>
+    let thunk = () => {
+      let trimIt = (e) => e.trim();
+      let getText = (e) => e.innerText;
+      let splitNameAndFamilyName = (e) => {
+        // Remove asterisks and trim whitespace
+        let cleanName = e.replace(/\*/g, '').trim();
+        let splitted = cleanName.split(' ');
 
-     return [lname, fnames];
-   }
+        let fnames = splitted.slice(0, -1).join(' ');
+        let lname = splitted.at(-1);
 
-   let authors = Array.from(document.getElementsByClassName("author"))
-     .map(getText)
-     .map(trimIt)
-     .map(splitNameAndFamilyName);
-     
-   let firstAuthorLName = authors[0][0];
-   let affiliationElements = Array.from(document.getElementsByClassName("affiliation"))
-     .filter(e => e.nodeName === "P")
-     .map(getText)
-     .map(trimIt);
+        return [lname, fnames];
+      };
 
-   let publishedWhen = "{{ page.date | date: '%B %-d, %Y' }}";
-   let title = "{{ page.title }}";
-   let description = "{{ page.description }}";
-   let publishedYear = "{{ page.date | date: '%Y' }}";
-   let currentDate = "{{ site.time | date: '%B %-d, %Y' }}";
+      let authors = Array.from(document.getElementsByClassName('author')).map(getText).map(trimIt).map(splitNameAndFamilyName);
 
-   {
-     let authorsBibtex = authors.map(e => `${e[0]}, ${e[1]}`).join(" and ");
-     let bibtexTitleShorthand = (firstAuthorLName +
-             publishedYear +
-             title.split(" ").slice(0, 3).join("")
-     ).replace(" ", "").replace(/[\p{P}$+<=>^`|~]/gu, '').toLowerCase().trim();
-     
-     let bibtexTemplate = `
+      let firstAuthorLName = authors[0][0];
+      let affiliationElements = Array.from(document.getElementsByClassName('affiliation'))
+        .filter((e) => e.nodeName === 'P')
+        .map(getText)
+        .map(trimIt);
+
+      let publishedWhen = "{{ page.date | date: '%B %-d, %Y' }}";
+      let title = '{{ page.title }}';
+      let description = '{{ page.description }}';
+      let publishedYear = "{{ page.date | date: '%Y' }}";
+      let currentDate = "{{ site.time | date: '%B %-d, %Y' }}";
+
+      {
+        let authorsBibtex = authors.map((e) => `${e[0]}, ${e[1]}`).join(' and ');
+        let bibtexTitleShorthand = (firstAuthorLName + publishedYear + title.split(' ').slice(0, 3).join(''))
+          .replace(' ', '')
+          .replace(/[\p{P}$+<=>^`|~]/gu, '')
+          .toLowerCase()
+          .trim();
+
+        let bibtexTemplate = `
 @article{${bibtexTitleShorthand},
  author = {${authorsBibtex}},
  title = {${title}},
@@ -47,18 +45,16 @@
  note = {Accessed ${currentDate}},
  url  = {${window.location.href}}
 }`.trim();
-     document.getElementById("bibtex-box").innerText = bibtexTemplate;
-   }
- };
+        document.getElementById('bibtex-box').innerText = bibtexTemplate;
+      }
+    };
 
- document.addEventListener('readystatechange', function(event) {
-   if (document.readyState === "complete") {
-     thunk();
-   }
- });
-</script>
-
-
+    document.addEventListener('readystatechange', function (event) {
+      if (document.readyState === 'complete') {
+        thunk();
+      }
+    });
+  </script>
 
   <head>
     {% include head.liquid %}
@@ -172,8 +168,8 @@
 
       {% if page.citation %}
         <d-article id="bibtex-container" class="related highlight">
-        For attribution in academic contexts, you can cite this post as
-        <pre id="bibtex-box">
+          For attribution in academic contexts, you can cite this post as
+          <pre id="bibtex-box">
           PLACEHOLDER FOR BIBTEX
         </pre>
         </d-article>
@@ -193,6 +189,4 @@
     {% include scripts/back_to_top.liquid %}
     {% include scripts/search.liquid %}
   </body>
-
-
 </html>

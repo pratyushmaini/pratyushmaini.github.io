@@ -373,16 +373,16 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 
   .contact-icons {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     a {
       i {
-        font-size: 1.5rem;
-        width: 2.5rem;
-        height: 2.5rem;
+        font-size: 1.2rem;
+        width: 2rem;
+        height: 2rem;
       }
       img {
-        width: 2.5rem;
-        height: 2.5rem;
+        width: 2rem;
+        height: 2rem;
       }
     }
   }
@@ -1042,11 +1042,11 @@ nav[data-toggle="toc"] {
 /* small screens */
 @media (max-width: 576px) {
   .profile {
-    width: 100%;  // Full width on mobile
-    margin: 0 auto;  // Center it
-    
+    width: 100%; // Full width on mobile
+    margin: 0 auto; // Center it
+
     img {
-      max-width: 200px;  // Limit image size
+      max-width: 200px; // Limit image size
       margin: 0 auto;
       display: block;
     }
@@ -1054,11 +1054,11 @@ nav[data-toggle="toc"] {
 
   .navbar {
     padding: 0.5rem;
-    
+
     .navbar-nav {
       padding: 0.5rem 0;
     }
-    
+
     .nav-item {
       padding: 0.5rem 0;
       text-align: center;
@@ -1318,7 +1318,6 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
-
 
 .hidden {
   display: none;
