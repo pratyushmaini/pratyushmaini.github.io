@@ -49,6 +49,8 @@ Pratyush is a Ph.D. student in the Machine Learning Department at Carnegie Mello
 </blockquote>
 </div>
 
+---
+
 ## Talks
 
 - May 2024: \[Upcoming\] Stanford NLP Seminar
@@ -71,6 +73,8 @@ Pratyush is a Ph.D. student in the Machine Learning Department at Carnegie Mello
 - October 2023: T-MARS @ [ICCV 2023, Datacomp Workshop](https://www.datacomp.ai/dcclip/workshop.html)
 - September 2023: T-MARS @ [Ludwig Schmidt's lab](https://people.csail.mit.edu/ludwigs/)
 - June 2022: Characterizing Datapoints via Second-split Forgetting @ SCIS ICML 2022
+
+---
 
 ## Publications
 
@@ -348,9 +352,9 @@ Findings of the Association for Computational Linguistics: EMNLP 2020 (**EMNLP**
 	note={Also presented at BlackBoxNLP'20}
 }</pre></div>
 
----
+<!-- --- -->
 
-\* = equal contribution
+\* = _equal contribution_
 
 <!-- ##  Academic Service
 
@@ -362,5 +366,16 @@ _Others:_ **IEEE S&P** 2021\*, **CVPR** 2022, **AISTATS** 2022
 ---
 
 \* = external reviewer -->
+
+---
+
+## students mentored
+
+- **Mrigank Raman**, MSML (2022) → Abridge AI
+- **Xuchen Gong**, MSML (2023) → PhD at UChicago
+- **Sumukh Aithal**, MSML (2024) → Mistral
+- **Vineeth Kada**, MSML (2024) → Anthropic
+- **Vishruth Veerendranath**, MIIS (2024) → Snowflake
+- **Vishwa Shah**, MIIS (2024) → Apple
 
 ---

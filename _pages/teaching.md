@@ -14,7 +14,7 @@ _Instructor, Fall 2024, Carnegie Mellon University_
 
 A graduate-level course exploring the intersection of privacy, memorization, and intellectual property in modern AI systems. The course covers theoretical foundations of privacy attacks, memorization in large language models, and practical defenses against privacy vulnerabilities. Students engage in hands-on projects involving red team/blue team exercises to identify and mitigate privacy risks in generative models.
 
-[Course Website](https://www.pratyushmaini.github.io/10-799/)
+[Course Website](https://pratyushmaini.github.io/cmu-10-799/)
 
 ---
 
