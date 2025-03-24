@@ -371,11 +371,15 @@ _Others:_ **IEEE S&P** 2021\*, **CVPR** 2022, **AISTATS** 2022
 
 ## students mentored
 
-- **Mrigank Raman**, MSML (2022) → Abridge AI
+- **Mrigank Raman**, MSML (2022) → Abridge
 - **Xuchen Gong**, MSML (2023) → PhD at UChicago
 - **Sumukh Aithal**, MSML (2024) → Mistral
 - **Vineeth Kada**, MSML (2024) → Anthropic
 - **Vishruth Veerendranath**, MIIS (2024) → Snowflake
 - **Vishwa Shah**, MIIS (2024) → Apple
+- **Anmol Mekala**, MS @ UMass (2025) (ongoing)
+- **Vineeth Dorna**, MS @ UMass (2025) (ongoing)
+- **Gunjan Dhanuka**, MSCS (2025) (ongoing)
+- **Bihe Zhao**, PhD at CISPA (ongoing)
 
 ---
