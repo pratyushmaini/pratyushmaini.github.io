@@ -28,7 +28,7 @@ social: true # includes social icons at the bottom of the page
 
 <p style="text-align: center;"><i> ~~ <br> I like to observe. Look for patterns. Ponder over these generalizations. Try to refute them. <br> &nbsp;&nbsp; Or otherwise prove their validity. And re-imagine their applications in alternate spheres. <br> ~~  </i></p>
 
-I am a PhD student in the Machine Learning Department at Carnegie Mellon University, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. <a href="javascript:dropdown('previously');">Previously,</a>
+I am a PhD student in the Machine Learning Department at Carnegie Mellon University, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. My research is partially supported by OpenAI Cybersecurity Award. <a href="javascript:dropdown('previously');">Previously,</a>
 
 <div id="previously" class="hidden">
 Previously, I spent a wonderful year working in the AI Solutions Lab at Samsung Research and Development Headquarters in South Korea, before which I completed my bachelor's in Computer Science and Engineering from IIT Delhi.
