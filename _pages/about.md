@@ -54,7 +54,8 @@ Pratyush is a Ph.D. student in the Machine Learning Department at Carnegie Mello
 ## Talks
 
 - May 2024: \[Upcoming\] Stanford NLP Seminar
-- March 2024: How data influences safety @ Schmidt Sciences Safety Convention
+- April 2024: Dataset Inference, Unlearning, and Memorization Report Cards @ OpenAI
+- March 2024: Safety Pretraining @ Schmidt Sciences Safety Convention
 - December 2024: Synthetic Pretraining @ Stanford ([Ludwig Schmidt's lab](https://people.csail.mit.edu/ludwigs/))
 - October 2024: Mentorship Panel at COLM @ [Penn-MLR](https://mlrpenn.vercel.app/workshops/MLR%40Penn%20Workshop%20on%20Foundation%20Models)
 - September 2024: Guest Lecture on Data Curation @ [CMU-10605](https://10605.github.io/)
