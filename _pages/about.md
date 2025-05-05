@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>📍 70% Pitt. | 20% Cali | 10% Delhi</p>
+    <p>📍 70% Cali. | 20% Pitt | 10% Delhi</p>
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
