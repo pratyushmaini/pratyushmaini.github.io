@@ -28,7 +28,7 @@ social: true # includes social icons at the bottom of the page
 
 <p style="text-align: center;"><i> ~~ <br> I like to observe. Look for patterns. Ponder over these generalizations. Try to refute them. <br> &nbsp;&nbsp; Or otherwise prove their validity. And re-imagine their applications in alternate spheres. <br> ~~  </i></p>
 
-I am a PhD student in the Machine Learning Department at Carnegie Mellon University, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. My research is partially supported by the [OpenAI Cybersecurity Award](https://openai.com/index/security-on-the-path-to-agi/). <a href="javascript:dropdown('previously');">Previously,</a>
+I am a PhD candidate in the Machine Learning Department at Carnegie Mellon University, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. My research is partially supported by the [OpenAI Cybersecurity Award](https://openai.com/index/security-on-the-path-to-agi/). <a href="javascript:dropdown('previously');">Previously,</a>
 
 <div id="previously" class="hidden">
 Previously, I spent a wonderful year working in the AI Solutions Lab at Samsung Research and Development Headquarters in South Korea, before which I completed my bachelor's in Computer Science and Engineering from IIT Delhi.
@@ -45,7 +45,7 @@ During my undergraduate years, I was fortunate to have had the opportunity to ad
 
 <div id="bio" class="hidden">
 <blockquote>
-Pratyush is a Ph.D. student in the Machine Learning Department at Carnegie Mellon University, and a founding member of DatologyAI. In his work, he has developed scalable and performant methods for improving the quality of data that we train machine learning models on. He has also developed methods that allow us to evaluate, locate, and mitigate the memorization of data points by neural networks. His works have been recognized through a best paper award nomination at NeurIPS, and multiple oral and spotlight talks at important ML conferences.
+Pratyush is a Ph.D. candidate in the Machine Learning Department at Carnegie Mellon University, and a founding member of DatologyAI. In his work, he has developed scalable and performant methods for improving the quality of data that we train machine learning models on. He has also developed methods that allow us to evaluate, locate, and mitigate the memorization of data points by neural networks. His works have been recognized through a best paper award nomination at NeurIPS, and multiple oral and spotlight talks at major ML conferences.
 </blockquote>
 </div>
 
