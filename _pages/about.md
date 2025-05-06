@@ -6,7 +6,7 @@ subtitle: <a href='#'>Carnegie Mellon University / DatologyAI</a>
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_compressed.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>📍 70% Cali. | 20% Pitt | 10% Delhi</p>
