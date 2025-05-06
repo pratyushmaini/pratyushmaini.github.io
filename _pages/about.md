@@ -372,6 +372,8 @@ _Others:_ **IEEE S&P** 2021\*, **CVPR** 2022, **AISTATS** 2022
 
 ## students mentored
 
+I have been extremely fortunate and privileged to collaborate with some insanely talented and passionate students on their journey to upskill themselves.
+
 - **Mrigank Raman**, MSML (2022) → Abridge
 - **Xuchen Gong**, MSML (2023) → PhD at UChicago
 - **Sumukh Aithal**, MSML (2024) → Mistral
