@@ -52,10 +52,12 @@ Pratyush is a Ph.D. candidate in the Machine Learning Department at Carnegie Mel
 ---
 
 ## Talks
-
-- May 2024: \[Upcoming\] Stanford NLP Seminar
-- April 2024: Dataset Inference, Unlearning, and Memorization Report Cards @ OpenAI
-- March 2024: Safety Pretraining @ Schmidt Sciences Safety Convention
+- July 2025: MAGIC: Diffusion Model Memorization @ ICML'25: [Upcoming]
+- July 2025: MemFM @ICML'25: [Upcoming]
+- July 2025: Dig-BUGS @ ICML'25: [Upcoming]
+- May 2025: Stanford NLP Seminar: [What Memorization Research Taught Me About Safety](https://nlp.stanford.edu/seminar/)
+- April 2025: Dataset Inference, Unlearning, and Memorization Report Cards @ OpenAI
+- March 2025: Safety Pretraining @ Schmidt Sciences Safety Convention
 - December 2024: Synthetic Pretraining @ Stanford ([Ludwig Schmidt's lab](https://people.csail.mit.edu/ludwigs/))
 - October 2024: Mentorship Panel at COLM @ [Penn-MLR](https://mlrpenn.vercel.app/workshops/MLR%40Penn%20Workshop%20on%20Foundation%20Models)
 - September 2024: Guest Lecture on Data Curation @ [CMU-10605](https://10605.github.io/)
