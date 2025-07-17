@@ -52,7 +52,7 @@ Pratyush is a Ph.D. candidate in the Machine Learning Department at Carnegie Mel
 ---
 
 ## Talks
-- July 2025: MAGIC:  Diffusion Model Memorization Auditing via Generative Image Compression @ [MemFM, ICML'25'(https://icml2025memfm.github.io/)
+- July 2025: MAGIC:  Diffusion Model Memorization Auditing via Generative Image Compression @ [MemFM, ICML'25](https://icml2025memfm.github.io/)
 - July 2025: Unlocking Post-hoc Dataset Inference with Synthetic Data @ [Dig-BUGS](https://icml2025digbugs.github.io/), ICML'25
 - July 2025: Invited Talk MemFM @ICML'25: [What Memorization Research Taught Me About Safety](https://icml2025memfm.github.io/)
 - July 2025: Panelist @ FPF[https://fpf.org/] Technologist Roundtable Series for Policymakers on “Machine Unlearning”
