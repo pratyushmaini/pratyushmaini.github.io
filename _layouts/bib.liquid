@@ -24,6 +24,27 @@
         {% else %}
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
         {% endif %}
+        
+        <!-- Award badges right below venue -->
+        {% if entry.awards %}
+          <div class="mt-1">
+            {% assign award_list = entry.awards | split: ';' %}
+            {% for award_item in award_list %}
+              {% assign award = award_item | strip %}
+              {% assign award_color = '#ffc107' %}
+              {% if award contains 'Best Paper' %}
+                {% assign award_color = '#dc3545' %}
+              {% elsif award contains 'Oral' %}
+                {% assign award_color = '#28a745' %}
+              {% elsif award contains 'Spotlight' %}
+                {% assign award_color = '#17a2b8' %}
+              {% endif %}
+              <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
+                {{award}}
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
       {% endif %}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
