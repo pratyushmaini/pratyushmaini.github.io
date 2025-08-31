@@ -57,12 +57,16 @@
                   {% assign award_color = '#17a2b8' %}
                 {% endif %}
               {% elsif award contains 'Nominee' %}
-                {% assign award_color = '#6c757d' %}
+                {% assign award_color = '#ff6b35' %}
               {% endif %}
               
               {% if is_workshop %}
-                <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%; border: 2px dashed rgba(255,255,255,0.6);">
-                  {{award}}
+                <!-- Workshop awards in two lines -->
+                {% assign award_parts = award | split: '(' %}
+                {% assign award_type = award_parts[0] | strip %}
+                {% assign workshop_name = award_parts[1] | replace: ')', '' | strip %}
+                <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
+                  {{award_type}}<br>{{workshop_name}}
                 </div>
               {% else %}
                 <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
