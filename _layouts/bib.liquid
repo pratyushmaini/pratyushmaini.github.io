@@ -247,10 +247,8 @@
           <a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
         {% endif %}
       {% endif %}
-      {% if entry.video and site.enable_video_embedding %}
-        <a class="abstract btn btn-sm z-depth-0" role="button">Video</a>
-      {% elsif entry.video %}
-        <a href="{{ entry.video }}" class="btn btn-sm z-depth-0" role="button">Video</a>
+      {% if entry.video %}
+        <a class="video btn btn-sm z-depth-0" role="button" onclick="toggleDropdown('video-{{ entry.key }}')">Video</a>
       {% endif %}
       {% if entry.blog %}
         <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
@@ -266,11 +264,10 @@
         {% endif %}
       {% endif %}
       {% if entry.slides %}
-        {% if entry.slides contains '://' %}
-          <a href="{{ entry.slides }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
-        {% else %}
-          <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
-        {% endif %}
+        <a class="slides btn btn-sm z-depth-0" role="button" onclick="toggleDropdown('slides-{{ entry.key }}')">Slides</a>
+      {% endif %}
+      {% if entry.tweet %}
+        <a class="tweet btn btn-sm z-depth-0" role="button" onclick="toggleDropdown('tweet-{{ entry.key }}')">Tweet</a>
       {% endif %}
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
@@ -370,6 +367,44 @@
       <strong>BibTeX Citation:</strong>
       <pre style="background: #fff; padding: 8px; margin-top: 8px; font-size: 0.8em; overflow-x: auto;">{{- entry.bibtex | hideCustomBibtex -}}</pre>
     </div>
+
+    <!-- Hidden slides dropdown -->
+    {% if entry.slides %}
+      <div id="slides-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #6f42c1; border-radius: 4px;">
+        <strong>Slides:</strong>
+        <div style="margin-top: 8px;">
+          {% if entry.slides contains '://' %}
+            <a href="{{ entry.slides }}" target="_blank" class="btn btn-sm btn-outline-primary">View Slides</a>
+          {% else %}
+            <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" target="_blank" class="btn btn-sm btn-outline-primary">Download Slides</a>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- Hidden tweet dropdown -->
+    {% if entry.tweet %}
+      <div id="tweet-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #1da1f2; border-radius: 4px;">
+        <strong>Tweet Thread:</strong>
+        <div style="margin-top: 8px;">
+          <a href="{{ entry.tweet }}" target="_blank" class="btn btn-sm btn-outline-primary">View on Twitter</a>
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- Hidden video dropdown -->
+    {% if entry.video %}
+      <div id="video-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #dc3545; border-radius: 4px;">
+        <strong>Video:</strong>
+        <div style="margin-top: 8px;">
+          {% if site.enable_video_embedding %}
+            <div style="text-align: center;">{% include video.liquid path=entry.video class="img-fluid rounded z-depth-1" controls=true %}</div>
+          {% else %}
+            <a href="{{ entry.video }}" target="_blank" class="btn btn-sm btn-outline-primary">Watch Video</a>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
 
     {% if entry.bibtex_show %}
       <!-- Hidden bibtex block -->
