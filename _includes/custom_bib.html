@@ -1,0 +1,38 @@
+{% raw %}
+<li>
+  <span class="title">
+    {% if entry.pdf %}<a href="{{ entry.pdf }}">{% elsif entry.url %}<a href="{{ entry.url }}">{% endif %}
+      {{ entry.title }}
+    {% if entry.pdf or entry.url %}</a>{% endif %}
+  </span>
+  {% if entry.abbr or entry.year %}
+    <span class="meta"> — {% if entry.abbr %}<strong>{{ entry.abbr }}</strong>{% endif %}{% if entry.year %} {{ entry.year }}{% endif %}</span>
+  {% endif %}
+
+  {% assign awards = entry.awards | to_s | split: ';' | map: 'strip' | reject: '' %}
+  {% if awards.size > 0 %}
+    <span class="badges">
+      {% for a in awards %}<span class="badge">{{ a }}</span>{% endfor %}
+    </span>
+  {% endif %}
+
+  <div class="authors">{{ entry.author }}</div>
+
+  {% assign venues = entry.venues | to_s | split: ';' | map: 'strip' | reject: '' %}
+  {% if venues.size > 0 %}
+    <span class="venues">{{ venues | join: ' · ' }}</span>
+  {% endif %}
+
+  {% if entry.tldr %}<span class="tldr">{{ entry.tldr }}</span>{% endif %}
+
+  {% assign linkpairs = entry.links | to_s | split: ';' | map: 'strip' | reject: '' %}
+  {% if linkpairs.size > 0 %}
+    <div class="links">
+      {% for L in linkpairs %}
+        {% assign kv = L | split: ':' %}
+        <a href="{{ kv[1] }}" target="_blank">{{ kv[0] | upcase }}</a>
+      {% endfor %}
+    </div>
+  {% endif %}
+</li>
+{% endraw %}
