@@ -31,6 +31,7 @@ permalink: /publications/
   <span class="tab active" data-target="tab-selected">Selected Publications</span>
   <span class="tab" data-target="tab-mem">Memorization</span>
   <span class="tab" data-target="tab-cur">Data Curation</span>
+  <span class="tab" data-target="tab-others">Others</span>
 </div>
 
 <div id="tab-selected" class="section active">
@@ -352,6 +353,94 @@ Datacomp Workshop @ **ICCV** 2023 ![](https://img.shields.io/badge/-workshop-blu
   author={Maini, Pratyush and Goyal, Sachin and Lipton, Zachary C and Kolter, J Zico and Raghunathan, Aditi},
   booktitle={International Conference on Learning Representations},
   year={2024}
+}</pre></div>
+
+</div>
+
+<div id="tab-others" class="section">
+
+## Other Publications
+
+(7) [Model-tuning Via Prompts Makes NLP Models Adversarially Robust](https://arxiv.org/abs/2303.07320){:target="\_blank"}  
+_Mrigank Raman\*, Pratyush Maini\*, Zico Kolter, Zachary C. Lipton, Danish Pruthi_  
+Empirical Methods in Natural Language Processing (**EMNLP**) 2023 ![](https://img.shields.io/badge/-conference-brightgreen)  
+AdvML-Frontiers @ International Conference on Machine Learning (**ICML**) 2023 ![](https://img.shields.io/badge/-workshop-blue)  
+<a href="javascript:dropdown('others-model-tuning-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2303.07320){:target="\_blank"} | [Slides](files/ModelTuning/ModelTuning_Slides.pdf){:target="\_blank"} | [Poster](files/ModelTuning/ModelTuning_Poster.pdf){:target="\_blank"} | <a href="javascript:dropdown('others-model-tuning-cite');">Citation</a>
+
+<div id="others-model-tuning-tldr" class="hidden"><b>TLDR:</b> We show that model-tuning via prompts can improve adversarial robustness in NLP models by leveraging task-specific prompts during fine-tuning.<br><br> </div>
+
+<div id="others-model-tuning-cite" class="hidden">
+<pre>@inproceedings{raman2023modeltuning,
+  title={Model-tuning Via Prompts Makes NLP Models Adversarially Robust},
+  author={Raman, Mrigank and Maini, Pratyush and Kolter, J Zico and Lipton, Zachary C and Pruthi, Danish},
+  booktitle={Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing},
+  year={2023}
+}</pre></div>
+
+(4) [Data-Free Model Extraction](https://arxiv.org/abs/2011.14779){:target="\_blank"}  
+_Jean-Baptiste Truong\*, Pratyush Maini\*, Robert Walls, Nicolas Papernot_  
+Conference on Computer Vision and Pattern Recognition (**CVPR**) 2021 ![](https://img.shields.io/badge/-conference-brightgreen)  
+<a href="javascript:dropdown('others-dfme-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2011.14779){:target="\_blank"} | [Code](https://github.com/cake-lab/datafree-model-extraction){:target="\_blank"} | [Poster](files/DFME/DFME_Poster.pdf){:target="\_blank"} | <a href="javascript:dropdown('others-dfme-cite');">Citation</a>
+
+<div id="others-dfme-tldr" class="hidden"><b>TLDR:</b> We analyze the importance of similarity between surrogate & victim datasets for the success of model stealing attacks and develop a method to steal ML models with zero knowledge of the victim's training data.<br><br> </div>
+<div id="others-dfme-cite" class="hidden">
+<pre>@inproceedings{truong2021data,
+	title={Data-Free Model Extraction},
+	author={Truong, Jean-Baptiste and Maini, Pratyush and Walls, Robert J and Papernot, Nicolas},
+	booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+	year={2021},
+	url={https://arxiv.org/abs/2011.14779}
+}</pre></div>
+
+(3) [Perturbation Type Categorization for Multiple $\ell_p$ Bounded Adversarial Robustness](https://openreview.net/forum?id=Oe2XI-Aft-k){:target="\_blank"}  
+_Pratyush Maini, Xinyun Chen, Bo Li, Dawn Song_  
+Conference on Uncertainty in Artificial Intelligence (**UAI**) 2022 ![](https://img.shields.io/badge/-conference-brightgreen)  
+ICML Workshop on Uncertainty and Robustness in Deep Learning ![](https://img.shields.io/badge/-workshop-blue)  
+<a href="javascript:dropdown('others-protector-tldr');">TLDR</a> | [Paper](https://openreview.net/forum?id=Oe2XI-Aft-k){:target="\_blank"} | <a href="javascript:dropdown('others-protector-cite');">Citation</a>
+
+<div id="others-protector-tldr" class="hidden"><b>TLDR:</b> We demonstrate that adversarial perturbations belonging to different threat models can be separated, and use this intuition to propose a two-stage pipeline <i>PROTECTOR</i> that is robust against multiple perturbation types.<br><br> </div>
+<div id="others-protector-cite" class="hidden">
+<pre>@inproceedings{maini2022perturbation,
+  title={Perturbation Type Categorization for Multiple $\ell_p$ Bounded Adversarial Robustness},
+  author={Maini, Pratyush and Chen, Xinyun and Li, Bo and Song, Dawn},
+  booktitle={Proceedings of the 38th Conference on Uncertainty in Artificial Intelligence},
+  year={2022},
+  url={https://openreview.net/forum?id=Oe2XI-Aft-k}
+}</pre></div>
+
+(2) [Adversarial Robustness Against the Union of Multiple Perturbation Models](https://arxiv.org/abs/1909.04068){:target="\_blank"}  
+_Pratyush Maini, Eric Wong, Zico Kolter_  
+International Conference on Machine Learning (**ICML**) 2020 ![](https://img.shields.io/badge/-conference-brightgreen)  
+<a href="javascript:dropdown('others-multiple-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/1909.04068){:target="\_blank"} | [Video](https://slideslive.com/38928141){:target="\_blank"} | [Slides](files/MSD/robust_union.pdf){:target="\_blank"} | [Code](https://github.com/locuslab/robust_union){:target="\_blank"} | <a href="javascript:dropdown('others-multiple-cite');">Citation</a>
+
+<div id="others-multiple-tldr" class="hidden"><b>TLDR:</b> We develop a generalization of the standard PGD-based procedure to train architectures which are robust against multiple perturbation models, outperforming past approaches on the MNIST and CIFAR10 datasets.<br><br> </div>
+<div id="others-multiple-cite" class="hidden">
+<pre>@inproceedings{maini2020adversarial,
+	title={Adversarial Robustness Against the Union of Multiple Perturbation Models}, 
+	author={Maini, Pratyush and Wong, Eric and Kolter, J Zico},
+	booktitle={Proceedings of the 37th International Conference on Machine Learning},
+	year={2020},
+	url={https://arxiv.org/abs/1909.04068}
+}</pre></div>
+    
+(1) [Why and when should you pool? Analyzing Pooling in Recurrent Architectures](https://arxiv.org/abs/2005.00159){:target="_blank"}   
+*Pratyush Maini, Keshav Kolluru, Danish Pruthi, Mausam*   
+Findings of the Association for Computational Linguistics: EMNLP 2020 (**EMNLP**) ![](https://img.shields.io/badge/-conference-brightgreen)   
+**BlackBoxNLP** 2020 ![](https://img.shields.io/badge/-workshop-blue)   
+<a href="javascript:dropdown('others-pooling-tldr');">TLDR</a> | [Paper](https://arxiv.org/abs/2005.00159){:target="_blank"} | [Slides](files/Pooling/Pooling_slides.pdf){:target="_blank"} | [Code](https://github.com/dair-iitd/PoolingAnalysis){:target="_blank"} | [Blog](https://pratyushmaini.github.io/Pooling-Analysis){:target="_blank"} | [Poster](files/Pooling/Pooling_Poster.pdf){:target="_blank"} | <a href="javascript:dropdown('others-pooling-cite');">Citation</a>     
+<div id="others-pooling-tldr" class="hidden"><b>TLDR:</b><ol>
+	<li>Pooling (and attention) help improve learning ability and positional invariance of BiLSTMs.</li>
+	<li>Pooling helps improve sample efficiency (low-resource settings) and is particularly beneficial when important words lie away from the end of the sentence.</li>
+	<li>Our proposed pooling technique, max-attention (MaxAtt), helps improve upon past approaches on standard accuracy metrics, and is more robust to distribution shift.</li>
+	</ol><br><br> </div>
+<div id="others-pooling-cite" class="hidden">
+<pre>@inproceedings{maini2020pool,
+	title={Why and When Should You Pool? Analyzing Pooling in Recurrent Architectures},
+	author={Maini, Pratyush and Kolluru, Keshav and Pruthi, Danish and Mausam},
+	booktitle={Findings of the Association for Computational Linguistics: EMNLP 2020},
+	year={2020},
+	url={https://arxiv.org/abs/2005.00159},
+	note={Also presented at BlackBoxNLP'20}
 }</pre></div>
 
 </div>
