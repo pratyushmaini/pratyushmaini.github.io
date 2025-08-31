@@ -210,6 +210,9 @@
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awareded{% endif -%}
         </a>
       {% endif %}
+      {% if entry.tldr %}
+        <a class="tldr btn btn-sm z-depth-0" role="button" onclick="toggleDropdown('tldr-{{ entry.key }}')">TLDR</a>
+      {% endif %}
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
@@ -218,6 +221,10 @@
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+      {% endif %}
+      {% assign bibtex_show = true %}
+      {% if bibtex_show %}
+        <a class="citation btn btn-sm z-depth-0" role="button" onclick="toggleDropdown('citation-{{ entry.key }}')">Citation</a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
@@ -350,6 +357,19 @@
         <p>{{ entry.abstract }}</p>
       </div>
     {% endif %}
+
+    <!-- Hidden TLDR dropdown -->
+    {% if entry.tldr %}
+      <div id="tldr-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #007bff; border-radius: 4px;">
+        <strong>TLDR:</strong> {{ entry.tldr }}
+      </div>
+    {% endif %}
+
+    <!-- Hidden citation dropdown -->
+    <div id="citation-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #28a745; border-radius: 4px;">
+      <strong>BibTeX Citation:</strong>
+      <pre style="background: #fff; padding: 8px; margin-top: 8px; font-size: 0.8em; overflow-x: auto;">{{- entry.bibtex | hideCustomBibtex -}}</pre>
+    </div>
 
     {% if entry.bibtex_show %}
       <!-- Hidden bibtex block -->

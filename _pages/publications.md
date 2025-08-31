@@ -54,4 +54,12 @@ function show(id){
 }
 tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.target)));
 const p=new URLSearchParams(location.search).get('tab'); if(p) show(p);
+
+// Dropdown functionality for TLDR, Citation, etc.
+function toggleDropdown(id) {
+  const element = document.getElementById(id);
+  if (element) {
+    element.style.display = element.style.display === 'none' ? 'block' : 'none';
+  }
+}
 </script>
