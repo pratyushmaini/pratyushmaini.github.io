@@ -312,14 +312,16 @@ jekyll-archives-v2:
 # -----------------------------------------------------------------------------
 
 scholar:
+  source: _bibliography
+  bibliography: papers.bib
+  style: _bibliography/ieee-with-url.csl
+  sort_by: year, month
+  order: descending
+  
   last_name: [Maini]
   first_name: [Pratyush]
 
-  style: apa
   locale: en
-
-  source: /_bibliography/
-  bibliography: papers.bib
   bibliography_template: bib
   # Note: if you have latex math in your bibtex, the latex filter
   # preprocessing may conflict with MathJAX if the latter is enabled.
@@ -335,6 +337,9 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
+
+owner:
+  name: "Pratyush Maini"   # ensures my name appears bold in author lists
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
