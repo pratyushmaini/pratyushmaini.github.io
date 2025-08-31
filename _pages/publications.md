@@ -22,6 +22,7 @@ nav_order: 2
   <span class="tab" data-target="tab-mem">Memorization</span>
   <span class="tab" data-target="tab-cur">Data Curation</span>
   <span class="tab" data-target="tab-others">Others</span>
+  <span class="tab" data-target="tab-all">All</span>
 </div>
 
 <div class="publications">
@@ -40,6 +41,10 @@ nav_order: 2
 
 <div id="tab-others" class="tab-content">
 {% bibliography --query @*[keywords!~=Memorization][keywords!~=Data\ Curation][selected!=true] %}
+</div>
+
+<div id="tab-all" class="tab-content">
+{% bibliography %}
 </div>
 
 </div>

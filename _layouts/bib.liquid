@@ -32,16 +32,43 @@
             {% for award_item in award_list %}
               {% assign award = award_item | strip %}
               {% assign award_color = '#ffc107' %}
-              {% if award contains 'Best Paper' %}
-                {% assign award_color = '#dc3545' %}
-              {% elsif award contains 'Oral' %}
-                {% assign award_color = '#28a745' %}
-              {% elsif award contains 'Spotlight' %}
-                {% assign award_color = '#17a2b8' %}
+              {% assign is_workshop = false %}
+              
+              {% if award contains 'Workshop' %}
+                {% assign is_workshop = true %}
               {% endif %}
-              <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
-                {{award}}
-              </div>
+              
+              {% if award contains 'Best Paper' %}
+                {% if is_workshop %}
+                  {% assign award_color = '#e85d75' %}
+                {% else %}
+                  {% assign award_color = '#dc3545' %}
+                {% endif %}
+              {% elsif award contains 'Oral' %}
+                {% if is_workshop %}
+                  {% assign award_color = '#52c76f' %}
+                {% else %}
+                  {% assign award_color = '#28a745' %}
+                {% endif %}
+              {% elsif award contains 'Spotlight' %}
+                {% if is_workshop %}
+                  {% assign award_color = '#4cbad8' %}
+                {% else %}
+                  {% assign award_color = '#17a2b8' %}
+                {% endif %}
+              {% elsif award contains 'Nominee' %}
+                {% assign award_color = '#6c757d' %}
+              {% endif %}
+              
+              {% if is_workshop %}
+                <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%; border: 2px dashed rgba(255,255,255,0.6);">
+                  {{award}}
+                </div>
+              {% else %}
+                <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
+                  {{award}}
+                </div>
+              {% endif %}
             {% endfor %}
           </div>
         {% endif %}
