@@ -24,7 +24,7 @@
         {% else %}
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
         {% endif %}
-        
+
         <!-- Award badges right below venue -->
         {% if entry.awards %}
           <div class="mt-1">
@@ -33,11 +33,11 @@
               {% assign award = award_item | strip %}
               {% assign award_color = '#ffc107' %}
               {% assign is_workshop = false %}
-              
+
               {% if award contains 'Workshop' %}
                 {% assign is_workshop = true %}
               {% endif %}
-              
+
               {% if award contains 'Best Paper' %}
                 {% if is_workshop %}
                   {% assign award_color = '#e85d75' %}
@@ -59,18 +59,20 @@
               {% elsif award contains 'Nominee' %}
                 {% assign award_color = '#ff6b35' %}
               {% endif %}
-              
+
               {% if is_workshop %}
                 <!-- Workshop awards in two lines -->
                 {% assign award_parts = award | split: '(' %}
                 {% assign award_type = award_parts[0] | strip %}
                 {% assign workshop_name = award_parts[1] | replace: ')', '' | strip %}
                 <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
-                  {{award_type}}<br><i style="font-size: 0.9em;">{{workshop_name}}</i>
+                  {{ award_type -}}
+                  <br>
+                  <i style="font-size: 0.9em;">{{ workshop_name }}</i>
                 </div>
               {% else %}
                 <div class="badge text-white mt-1" style="background-color: {{award_color}}; font-size: 0.65em; display: block; width: 100%;">
-                  {{award}}
+                  {{ award }}
                 </div>
               {% endif %}
             {% endfor %}
@@ -388,26 +390,40 @@
 
     <!-- Hidden TLDR dropdown -->
     {% if entry.tldr %}
-      <div id="tldr-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #007bff; border-radius: 4px;">
+      <div
+        id="tldr-{{ entry.key }}"
+        class="dropdown-content"
+        style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #007bff; border-radius: 4px;"
+      >
         <strong>TLDR:</strong> {{ entry.tldr }}
       </div>
     {% endif %}
 
     <!-- Hidden citation dropdown -->
-    <div id="citation-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #28a745; border-radius: 4px;">
+    <div
+      id="citation-{{ entry.key }}"
+      class="dropdown-content"
+      style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #28a745; border-radius: 4px;"
+    >
       <strong>BibTeX Citation:</strong>
       <pre style="background: #fff; padding: 8px; margin-top: 8px; font-size: 0.8em; overflow-x: auto;">{{- entry.bibtex | hideCustomBibtex -}}</pre>
     </div>
 
     <!-- Hidden slides dropdown -->
     {% if entry.slides %}
-      <div id="slides-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #6f42c1; border-radius: 4px;">
+      <div
+        id="slides-{{ entry.key }}"
+        class="dropdown-content"
+        style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #6f42c1; border-radius: 4px;"
+      >
         <strong>Slides:</strong>
         <div style="margin-top: 8px;">
           {% if entry.slides contains '://' %}
             <a href="{{ entry.slides }}" target="_blank" class="btn btn-sm btn-outline-primary">View Slides</a>
           {% else %}
-            <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" target="_blank" class="btn btn-sm btn-outline-primary">Download Slides</a>
+            <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" target="_blank" class="btn btn-sm btn-outline-primary"
+              >Download Slides</a
+            >
           {% endif %}
         </div>
       </div>
@@ -415,7 +431,11 @@
 
     <!-- Hidden tweet dropdown -->
     {% if entry.tweet %}
-      <div id="tweet-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #1da1f2; border-radius: 4px;">
+      <div
+        id="tweet-{{ entry.key }}"
+        class="dropdown-content"
+        style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #1da1f2; border-radius: 4px;"
+      >
         <strong>Tweet Thread:</strong>
         <div style="margin-top: 8px;">
           <a href="{{ entry.tweet }}" target="_blank" class="btn btn-sm btn-outline-primary">View on Twitter</a>
@@ -425,7 +445,11 @@
 
     <!-- Hidden video dropdown -->
     {% if entry.video %}
-      <div id="video-{{ entry.key }}" class="dropdown-content" style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #dc3545; border-radius: 4px;">
+      <div
+        id="video-{{ entry.key }}"
+        class="dropdown-content"
+        style="display: none; margin-top: 10px; padding: 10px; background: #f8f9fa; border-left: 4px solid #dc3545; border-radius: 4px;"
+      >
         <strong>Video:</strong>
         <div style="margin-top: 8px;">
           {% if site.enable_video_embedding %}

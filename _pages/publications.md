@@ -15,6 +15,7 @@ nav_order: 2
 </style>
 
 <!-- Bibsearch Feature -->
+
 {% include bib_search.liquid %}
 
 <div class="tabs" id="topic-tabs">

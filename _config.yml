@@ -317,7 +317,7 @@ scholar:
   bibliography: papers.bib
   sort_by: year, month
   order: descending
-  
+
   last_name: [Maini]
   first_name: [Pratyush]
 
@@ -339,7 +339,7 @@ scholar:
   group_order: descending
 
 owner:
-  name: "Pratyush Maini"   # ensures my name appears bold in author lists
+  name: "Pratyush Maini" # ensures my name appears bold in author lists
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
