@@ -1,6 +1,6 @@
 ---
 layout: about_with_top_social
-title: about
+title: About
 permalink: /
 subtitle: <a href='#'>Carnegie Mellon University / DatologyAI</a>
 
