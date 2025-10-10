@@ -1,4 +1,12 @@
 {
+  "scripts": {
+    "dev": "bundle exec jekyll serve --livereload --config _config.yml,_config-dev.yml",
+    "build": "bundle exec jekyll build",
+    "docker:dev": "docker compose up",
+    "docker:dev:slim": "docker compose -f docker-compose-slim.yml up",
+    "docker:down": "docker compose down -v",
+    "dev:chrome": "bash scripts/dev.sh"
+  },
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "^1.4.0",
     "prettier": "3.1.1"

@@ -1,26 +1,34 @@
 ---
 layout: distill
 citation: true
-title: "Risks of Synthetic Data in the Era of Experience"
-description: "As AI transitions from training on static datasets to learning from continuous streams of experience, we face evolving failure modes, both societal and technical. This blog examines some emerging challenges with such lifelong learning systems."
-date: 2025-06-11
+title: "Risks in the Era of Experience: Rewards, Exploration, and Hallucinations"
+description: "As AI shifts from static datasets to continuous experience, the main risks shift too: reward design and subtle hallucinations matter more than the overused specter of 'collapse'."
+date: 2025-06-19
 authors:
   - name: Pratyush Maini
     url: "https://pratyushmaini.github.io/"
     affiliations:
       name: DatologyAI & Carnegie Mellon University
-bibliography: 2025-06-19-collapse-to-hallucination.bib
+bibliography: 2025-06-19-experience-era-collapse.bib
 toc:
+  - name: Introduction
   - name: Emerging Risks in the Era of Experience
     subsections:
       - name: The Risk of Rewards
       - name: The Risk of Exploration
       - name: The Risk of Model Collapse
-  - name: Introduction
   - name: From Synthetic Data to "Model Collapse"
   - name: Hallucinations via Mode Interpolation
   - name: Conclusion
 ---
+
+## Introduction
+
+Agents that learn from the world will soon learn from us. That is the bet behind the Era of Experience: move beyond one‑shot training on frozen web scrapes and let systems improve through ongoing interaction with their environments<d-cite key="SilverSutton2025experience"></d-cite>.
+
+That shift changes which failures matter most. The headline risk is not a vague, unavoidable "model collapse." Trained well, modern systems can reap real gains from synthetic data while avoiding the classic recursion pitfalls<d-cite key="Shumailov2023curse,Schaeffer2025collapse"></d-cite>. The sharper risks are messier and closer to people: misspecified rewards, real‑world exploration on human subjects, and a quieter threat than collapse—hallucinations that slip in when truth is hard to check.
+
+This post lays out those risks plainly and argues for where to focus effort next.
 
 ## Emerging Risks in the Era of Experience
 
@@ -42,13 +50,9 @@ I will explore three critical risks that this new era poses, each representing a
     <figcaption>*The challenges of reward design in continuous learning systems: (1) Long-horizon rewards may be delayed or unclear, (2) Immediate rewards may conflict with long-term goals, (3) Personalization vs generalization tradeoffs in reward design.*</figcaption>
 </figure>
 
-The first risk lies in the treacherous nature of reward signals themselves. Unlike the formal proof systems in AlphaProof, which provided verifiable, objective rewards, real-world exploration operates in a fog of uncertainty. As Sutton and Silver note, *"In each case, the agent takes a sequence of steps so as to maximize long-term success with respect to the specified goal."* But herein lies the caveat: the definition of "success" is often scarily hazy.
+The first risk is the reward itself. Outside of games and proofs, reward is rarely clean. It is delayed, partial, and often ambiguous. As Sutton and Silver write, agents must "maximize long‑term success"—but in practice we only ever see noisy, local pieces of it<d-cite key="SilverSutton2025experience"></d-cite>.
 
-Consider the temporal challenge: rewards in the real world are frequently separated from actions by vast stretches of time. Have you heard of the fascinating story about the cigarette smoking paradox? the immediate reward is positive and tangible, while the negative consequences are so distant that governments had to intervene with regulations and warnings. When AI systems optimize for immediate feedback, they may inadvertently chart a course toward long-term catastrophe.
-
-The authors suggest that *"grounded rewards may arise from humans that are part of the agent's environment."* This introduces a second layer of complexity: the personalization paradox. As these systems become increasingly tailored to individual users—imagine your personal AI assistant learning your preferences and quirks—their mistakes may become similarly localized. Unlike traditional machine learning, where errors in one deployment can inform improvements across all instances, personalized agents risk creating isolated pockets of dysfunction that don't benefit from collective learning (think echo chambers). I really like the movie M3GAN in this regard.
-
-This tension between personalization and generalization will be one of the defining challenges of the Era of Experience. Much like autonomous vehicles, which must balance individual driving patterns with universal safety principles, AI agents will need sophisticated coordination mechanisms to learn from rare but critical events across the entire swarm of deployed systems.
+Two problems follow. First, time horizons: optimizing for immediate feedback can quietly trade off distant harms. Second, personalization: when agents tune rewards to each user, their errors personalize too. A mislearned preference on your device does not automatically get corrected by the crowd. We will need ways to share lessons across deployments—especially from rare, high‑stakes events—without erasing what makes systems useful to individuals.
 
 ### The Risk of Exploration: From Cave Man to Lab Man
 
@@ -57,15 +61,9 @@ This tension between personalization and generalization will be one of the defin
     <figcaption>*The evolution of exploration in AI systems: (1) From controlled lab environments to real-world deployment, (2) The role of human feedback in exploration, (3) The transition from "beta testers" to widespread adoption.*</figcaption>
 </figure>
 
-The second risk emerges from the very nature of experiential learning: exploration requires subjects, and in the Era of Experience, those subjects are us.
+The second risk is exploration on people. Users will be part of the loop, providing feedback that tunes rewards over time<d-cite key="SilverSutton2025experience"></d-cite>. That is powerful—and it makes the world the lab. Mistakes then land on real people, not simulators.
 
-Sutton and Silver note that *"users could provide feedback during the learning process, such as their satisfaction level, which could be used to fine-tune the reward function."* This seemingly innocuous statement masks a profound ethical concern. When the reward function involves real human lives and livelihoods, mistakes carry genuine consequences. In traditional scientific research, we conduct experiments in controlled laboratory settings before human trials. The Era of Experience threatens to invert this paradigm, turning society into a vast experimental apparatus.
-
-This creates what we might call the "beta tester stratification" problem. Initially, wealthy early adopters will likely serve as the primary feedback providers for these systems—essentially becoming paid beta testers for AI agents. They'll endure the bugs, inconsistencies, and occasional failures while the systems learn and improve. But as these technologies mature and become ubiquitous, the burden of being experimental subjects will inevitably spread to everyone.
-
-The economic implications are troubling. We're already witnessing the exploitation of human feedback providers in current AI training pipelines, where workers are poorly compensated for the critical task of rating and refining model outputs. The Era of Experience threatens to expand this dynamic dramatically—imagine contracts for "following an agent's recommendations for five years while providing continuous feedback." The power dynamics are stark: those with resources will shape the systems, while those without will bear the risks of their imperfect early iterations.
-
-Eventually, as these systems become woven into the fabric of daily life, every human interaction becomes a training signal. We'll all become unwitting participants in the grand experiment of AI development, with little choice but to provide the feedback that shapes these increasingly powerful systems.
+Two design imperatives follow. First, guardrails for exploration on humans: stage deployments, constrain policies, and prove safety properties for changes that affect many users at once. Second, equity of exposure: early adopters shouldn’t bear all the risk, and late adopters shouldn’t inherit unexamined biases. If every interaction becomes a training signal, we owe people a say in how their signals are used.
 
 ### The Risk of Model Collapse
 
@@ -89,7 +87,7 @@ Yet as alarm around model collapse spread through both academic circles and popu
 
 The key insight: fully **replacing** all real data with model outputs each generation is far more damaging than **augmenting** or mixing data sources. Subsequent studies demonstrated that *accumulating* synthetic data while retaining original data can sidestep the sharp performance drops (the "curse of recursion") that occur when repeatedly overwriting the training set.
 
-Empirical evidence from generator-driven training paradigms supports this more optimistic view. Consider **TinyStories**<d-cite key="Eldan2023tinystories"></d-cite>, which introduced a purely synthetic dataset of 2.2 million short stories (≈200 words each) generated by GPT-3.5/4. Despite being exclusively model-generated, TinyStories enabled tiny language models (<5 million parameters) to produce *fluent, grammatically correct* multi-paragraph narratives. Similarly, Hugging Face's ambitious **Cosmopedia** project<d-cite key="BenAllal2024cosmopedia"></d-cite> created a massive 25-billion-token pre-training corpus composed *entirely of synthetic text*—simulated textbooks, dialogues, wiki articles, and more—generated by strong base LLMs. Through careful prompt design and curation, the resulting dataset achieved breadth and stylistic balance comparable to real web data, with early results showing that Cosmopedia-trained models *outperformed larger models trained on purely real data* in certain benchmarks.
+Empirical evidence from generator-driven training paradigms supports this more optimistic view. Consider **TinyStories**<d-cite key="Eldan2023tinystories"></d-cite>, which introduced a synthetic corpus of ≈2.1M short stories generated by GPT‑3.5/4. Despite being exclusively model‑generated, TinyStories enabled tiny language models (<5M parameters) to produce fluent, multi‑paragraph narratives. Similarly, Hugging Face’s ambitious **Cosmopedia** project<d-cite key="BenAllal2024cosmopedia"></d-cite> created an open pretraining set with over 30M files and ~25B tokens—synthetic textbooks, dialogues, wiki articles, and more—generated by a strong base model and filtered for diversity. The lesson is consistent: synthetic data can extend capabilities when curated and mixed wisely; naive recursion is what hurts.
 
 These successes illuminate synthetic data's dual nature: **high-quality, diverse synthetic data can expand capabilities**, while unbridled recursive use of model outputs can degrade them. In practice, large-scale training runs have already embraced effective mitigations—mixing real and synthetic data, using multiple source models, filtering low-confidence outputs—to harness synthetic data's benefits without succumbing to collapse<d-cite key="Schaeffer2025collapse"></d-cite>.
 
@@ -100,8 +98,8 @@ A particularly striking example of failure modes beyond traditional collapse eme
 Unlike model collapse, which reduces diversity, this failure mode *introduces* novel artifacts through an unexpected mechanism. The core insight: when a training dataset contains several **distinct modes**—say, images of triangles and images of squares, but never both together—a diffusion model may *smoothly interpolate* between these modes during generation, yielding outputs that lie *between* real data modes and thus *outside the support* of the true distribution.
 
 <figure>
-    <img src="/assets/img/2025-06-19-experience-era-collapse/risk-interpolation.png" alt="Conceptual illustration of collapse vs hallucination"/>
-    <figcaption>*Conceptual illustration of three regimes: (1) **Model Collapse** – over generations of training on its own outputs, a model's output distribution (red X's) narrows and forgets modes that were present in the original data (gray points). (2) **Real Multi-Modal Data** – a true dataset may have multiple distinct modes with no samples in between. (3) **Hallucination via Mode Interpolation** – a generative model produces samples (purple ▲) that bridge between real modes where no actual data exists.*</figcaption>
+    <img src="/assets/img/2025-06-19-experience-era-collapse/risk-interpolation.png" alt="Illustration contrasting collapse (mode loss) with hallucination via interpolation"/>
+    <figcaption>Collapse shrinks support; interpolation invents it. In collapse, generations trained on generations forget tails of the true distribution. In mode interpolation, a model glides between disjoint data modes, producing plausible‑looking but unsupported hybrids.</figcaption>
 </figure>
 
 In **diffusion models**, which generate data through iterative refinement, mode interpolation arises from the model's attempt to approximate a *discontinuous* data distribution with a continuous denoising process<d-cite key="Aithal2024modeinterp"></d-cite>. When trained on high-quality datasets of human hands (each image showing a normal five-fingered hand), the model occasionally generates hands with *six or more fingers*—a classic diffusion oddity. These extra digits are *hallucinations*: the model isn't simply adding noise, but rather interpolating between learned modes to produce anatomically impossible outcomes.
@@ -124,13 +122,4 @@ What remedies exist? Research is increasingly focused on techniques for continua
 
 ## Conclusion
 
-The evolving narrative of generative model failures serves as a microcosm of AI's relentless progress: we solve one problem only to uncover new, more sophisticated challenges. *Model collapse* served as a crucial wake-up call about the naive use of endless synthetic data, spurring important safeguards and deeper understanding. We now appreciate that collapse is largely avoidable through careful curation and thoughtful data mixing<d-cite key="Schaeffer2025collapse"></d-cite>.
-
-The spotlight thus shifts to *hallucinations*—those subtle, hard-to-detect errors that persist even when models are well-trained and performing admirably by most metrics. As we embrace interactive, lifelong learning paradigms for AI, hallucinations represent a shadow that follows models into uncharted territory. In the Era of Experience, success will be measured not merely by how well models learn from their continuous data streams, but by how effectively they can *distinguish truth from the figments of their own imagination*.
-
-The path forward requires confronting hallucinations head-on—developing more sophisticated detection metrics, enforcing consistency with verified facts, and instilling a healthy skepticism in our agents. By doing so, we can hope to unlock the tremendous potential of experiential AI without losing our grip on reality.
-
-The next era of AI will belong to those who can keep their models *grounded*, even as they learn to soar. In this delicate balance between exploration and verification, between learning and truth-telling, lies the future of artificial intelligence that we can trust to navigate an increasingly complex world alongside us.
-
-
-
+Experience will make models better—if we make rewards honest, exploration careful, and learning grounded. Collapse is the easy story; hallucination is the hard one. That is where the work now lies.

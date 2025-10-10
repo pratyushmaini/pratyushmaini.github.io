@@ -3,9 +3,22 @@
  ******************************************************************************/
 
 // Typography
-
+// Use Palatino for titles/headings and a clean sans-serif for body text.
+// Inter pairs well; fall back to a robust system UI stack.
 body {
-  font-family: "Palatino", "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+d-title h1 {
+  font-family: "Palatino", "Palatino Linotype", "Palatino LT STD",
+    "Book Antiqua", Georgia, serif;
 }
 
 p,
