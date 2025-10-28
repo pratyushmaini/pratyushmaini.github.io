@@ -52,6 +52,7 @@ Pratyush is a Ph.D. candidate in the Machine Learning Department at Carnegie Mel
 ---
 
 ## Talks
+- November 2025: Towards Native Provenance at University of Washington
 - October 2025: BeyondWeb: Google Multilinguality Group
 - September 2025: Guest Lecture at CS294, UC Berkeley on Synthetic Data for Pretraining [Course WebPage](https://www.sewonmin.com/courses/cs294_288/)
 - July 2025: MAGIC: Diffusion Model Memorization Auditing via Generative Image Compression @ [MemFM, ICML'25](https://icml2025memfm.github.io/)
