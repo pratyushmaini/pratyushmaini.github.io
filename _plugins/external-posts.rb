@@ -59,7 +59,16 @@ module ExternalPosts
     def fetch_from_urls(site, src)
       src['posts'].each do |post|
         puts "...fetching #{post['url']}"
-        content = fetch_content_from_url(post['url'])
+        # Use manual title/description if provided, otherwise fetch from URL
+        if post['title'] && post['description']
+          content = {
+            title: post['title'],
+            content: '',
+            summary: post['description']
+          }
+        else
+          content = fetch_content_from_url(post['url'])
+        end
         content[:published] = parse_published_date(post['published_date'])
         create_document(site, src['name'], post['url'], content)
       end

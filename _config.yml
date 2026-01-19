@@ -176,6 +176,8 @@ external_sources:
     posts:
       - url: https://pratyushmaini.substack.com/p/reverse-engineering-a-phase-change-a96
         published_date: 2025-12-19
+        title: "Reverse Engineering a Phase Change in GPT's Training Data... with the Seahorse Emoji 🌊🐴"
+        description: "Why non-thinking models have started \"thinking out loud,\" and what it reveals about how frontier labs train their latest models."
 
 # -----------------------------------------------------------------------------
 # Newsletter

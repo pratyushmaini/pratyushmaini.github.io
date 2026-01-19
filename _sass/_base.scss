@@ -1631,9 +1631,9 @@ ninja-keys::part(ninja-input-wrapper) {
 .hero-2026 {
   padding: 2rem;
   margin-bottom: 1.5rem;
-  border-radius: 1.25rem;
+  border-radius: 0.5rem;
   background: var(--global-card-bg-color);
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 2px solid var(--global-theme-color);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
 }
 
