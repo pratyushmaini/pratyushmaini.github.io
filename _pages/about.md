@@ -19,10 +19,9 @@ social: true # includes social icons at the bottom of the page
 
 <section class="hero-2026">
 <blockquote class="hero-2026__quote">
-  <span>~ ~</span>
-  <span>I like to observe. Look for patterns. Ponder over these generalizations. Try to refute them.</span>
-  <span>Or otherwise prove their validity. And re-imagine their applications in alternate spheres.</span>
-  <span>~ ~</span>
+I like to observe. Look for patterns. Ponder over these generalizations. Try to refute them.   
+
+Or otherwise prove their validity. And re-imagine their applications in alternate spheres.
 </blockquote>
 
 <div class="hero-2026__summary" markdown="1">
