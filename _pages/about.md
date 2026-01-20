@@ -26,7 +26,9 @@ social: true # includes social icons at the bottom of the page
 </blockquote>
 
 <div class="hero-2026__summary" markdown="1">
-I am a PhD candidate in the Machine Learning Department at Carnegie Mellon University, and a founding member of [DatologyAI](http://www.datologyai.com). I am advised by [Prof. Zico Kolter](http://zicokolter.com/) and [Prof. Zachary Lipton](https://acmilab.org). My research goal is to make Machine Learning systems trustworthy to the extent that they can be safely and reliably deployed outside the comfort of our research labs. My research is partially supported by the [OpenAI Cybersecurity Award](https://openai.com/index/security-on-the-path-to-agi/).
+I am a PhD candidate in Machine Learning at Carnegie Mellon University and a founding member of [DatologyAI](http://www.datologyai.com), advised by [Zico Kolter](http://zicokolter.com/) and [Zachary Lipton](https://acmilab.org).
+
+My research studies how training data shapes the behavior, memorization, and reliability of foundation models, with the goal of making them safe and deployable beyond controlled research settings. My research is partially supported by the [OpenAI Cybersecurity Award](https://openai.com/index/security-on-the-path-to-agi/).
 
 </div>
 </section>
