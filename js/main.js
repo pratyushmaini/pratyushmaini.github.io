@@ -60,38 +60,38 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- Research Highlights arch expand/collapse ---
-  document.querySelectorAll('.arch').forEach(arch => {
-    const btn = arch.querySelector('.arch__cta');
+  document.querySelectorAll('.arch-card').forEach(card => {
+    const btn = card.querySelector('.arch-card__cta');
     const panelId = btn ? btn.getAttribute('aria-controls') : null;
     const panel = panelId ? document.getElementById(panelId) : null;
 
     function toggle() {
       if (!panel) return;
       const isOpen = !panel.hidden;
-      // Close all panels and deactivate arches
+      // Close all panels and deactivate cards
       document.querySelectorAll('.arch-panel').forEach(p => p.hidden = true);
-      document.querySelectorAll('.arch').forEach(a => a.classList.remove('active'));
-      document.querySelectorAll('.arch__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
+      document.querySelectorAll('.arch-card').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.arch-card__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
 
       if (!isOpen) {
         panel.hidden = false;
-        arch.classList.add('active');
+        card.classList.add('active');
         btn.setAttribute('aria-expanded', 'true');
-        // Scroll panel into view
         setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
       }
     }
 
-    arch.addEventListener('click', toggle);
+    card.addEventListener('click', toggle);
   });
 
   // Close buttons on panels
   document.querySelectorAll('.arch-panel__close').forEach(closeBtn => {
-    closeBtn.addEventListener('click', () => {
+    closeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
       const panel = closeBtn.closest('.arch-panel');
       panel.hidden = true;
-      document.querySelectorAll('.arch').forEach(a => a.classList.remove('active'));
-      document.querySelectorAll('.arch__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
+      document.querySelectorAll('.arch-card').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.arch-card__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
     });
   });
 
