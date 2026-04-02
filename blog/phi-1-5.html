@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phi-1.5 Model: A Case of Comparing Apples to Oranges? — Pratyush Maini</title>
+  <meta name="description" content="Exploring Microsoft's Phi-1.5 claims and showing the model performs significantly worse on perplexity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;450;500;550;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/assets/img/bear.png">
+  <script src="/js/components.js"></script>
+  <script src="/js/main.js"></script>
+</head>
+<body>
+  <div id="nav-slot"></div>
+
+  <main class="page-content">
+    <div class="container">
+
+      <a href="/blog/" class="back-link">&larr; Back to blog</a>
+
+      <div class="post-header fade-in">
+        <div class="post-header__date">September 14, 2023</div>
+        <h1 class="post-header__title">Phi-1.5 Model: A Case of Comparing Apples to Oranges?</h1>
+        <p class="post-header__authors">
+          <a href="/">Pratyush Maini</a> (Carnegie Mellon University)
+        </p>
+      </div>
+
+      <article class="post-body fade-in">
+
+        <h2>TLDR</h2>
+        <ol>
+          <li>Researchers from Microsoft recently released a paper <a href="https://arxiv.org/abs/2309.05463" target="_blank">"Textbooks are all you Need II"</a> creating a new 1.3 billion parameter model named <strong>Phi-1.5</strong> with performance on natural language tasks comparable to models 5x larger.</li>
+          <li>I explore the paper's claims and find that the <strong>model performs significantly worse</strong> than equal-sized counterparts when evaluated on perplexity. My investigation highlights how comparisons in the paper, while impressive, paint an incomplete picture (comparing apples to oranges).</li>
+          <li>In order to evaluate beyond perplexity, yet circumvent inadvertent gaming of benchmarks, I also created a new task of <strong>"slang" understanding</strong> and found that a model of similar size performs <strong>40% better than the Phi-1.5 model</strong>.</li>
+        </ol>
+
+        <img src="/blog/resources/perplexity.png" alt="Perplexity of OPT-1.3B, LLAMA2-7B, and Phi-1.5B models on various domains of the PILE" style="width:100%;">
+        <p class="caption"><strong>Figure 1</strong>: Perplexity of OPT-1.3B, LLAMA2-7B, and Phi-1.5B models on various domains of the PILE. The Phi-1.5 model performs 2x worse than the similarly sized OPT model across all domains. It performs better only on StackExchange (which is part of its training data) and GitHub.</p>
+
+        <hr>
+
+        <h2>Summary of the Paper</h2>
+        <ol>
+          <li>Microsoft introduced Phi-1.5, a 1.3 billion parameter LLM, predominantly trained on 30 billion tokens of synthetic "textbook-like" data.</li>
+          <li>The model's performance on common-sense reasoning, and question-answering benchmarks is impressive, rivaling models with 5-10 times its size.</li>
+          <li>The paper positions "textbook quality" data as a way to enhance the learning process compared to traditional web data.</li>
+          <li>The training concentrated on imparting common sense and broad world knowledge, rather than on web scraped data except for some filtered code data.</li>
+          <li>Phi-1.5 demonstrated competencies in multi-step reasoning, elementary coding, and even displayed rudimentary in-context learning abilities.</li>
+        </ol>
+
+        <h3>Twitter Controversy</h3>
+        <p><a href="https://x.com/suchenzang/status/1701615026648605095" target="_blank">Susan Zhang's tweets</a> have ignited discussions on Phi-1.5's benchmark results, hypothesizing that the model might have inadvertently trained on benchmark datasets. Zhang presents instances where the Phi-1.5 flawlessly solves math problems when aligned with the benchmark dataset's formatting but fumbles with slight format variations. This pattern, she argues, suggests data memorization over genuine comprehension. The call is that Microsoft should unveil the Phi models' training datasets to verify the benchmark assertions. The authors have responded to these claims, and I will not delve into this debate. The discussion in this blog points to a more concerning, yet nuanced issue.</p>
+
+        <hr>
+
+        <h2>My Explorations</h2>
+
+        <h3>The Curious Case of Data Diversity</h3>
+        <p>The Phi-1.5 model's data diversity remains shrouded in ambiguity (Section 2.2).</p>
+        <ol>
+          <li>Notably, the authors mention that they carefully selected 20k topics to enforce data diversity.</li>
+          <li>At other places (such as the Hugging Face model card), the authors mention "Given the nature of the training data, phi-1.5 is best suited for prompts using the QA format, the chat format, and the code format."</li>
+          <li>The authors go on to say, "It requires intricate iterations, strategic topic selection, and a deep understanding of knowledge gaps to ensure quality and diversity of the data."</li>
+          <li>In Section 2.4, the authors remark in bold: <strong>None of our models have undergone instruction fine-tuning or RLHF.</strong></li>
+        </ol>
+        <p>Based on my reading, and experiments that I detail ahead, it is evident that the training data for Phi-1.5 model was not traditional language modeling data. While the authors claim that the model was not instruction fine-tuned, it is <strong>unlikely</strong> that a model's training data is suited for "QA format" without having similar data in the training set. Even though there is no explicit fine-tuning stage, we can be quite confident that the pre-training data had large proportions of such data. In this light, the author's narrative in the paper appears misleading.</p>
+        <p>I am particularly concerned about the authors' comments about <strong>"intricate iterations, strategic topic selection, and a deep understanding of knowledge gaps"</strong> because they can inadvertently lead to gaming of benchmarks.</p>
+
+        <hr>
+
+        <h3>Perplexing Perplexities</h3>
+        <p>The results in this section made me wonder if Phi-1.5 should be pitted as a "language model" in the first place. There is no doubt that Phi-1.5 is a very valuable model, and one of the most impressive advances in LLM literature we have had in the last year. However, it is also important to understand what are the model's capabilities and what are its limitations.</p>
+        <p>Phi-1.5 is presented as an LLM. So let us evaluate its performance on language modeling by measuring the perplexity on multiple domains of the <a href="https://pile.eleuther.ai/" target="_blank">PILE dataset</a>.</p>
+        <p>Of the various domains in the PILE dataset, except for StackExchange and GitHub, the Phi-1.5 model performs significantly worse than the OPT-1.3B model. On average across all domains, its average perplexity is 2.1x worse than OPT-1.3B, and 3.5x worse than LLAMA2-7B. Notably, StackExchange constituted an important part of the training data of Phi-1.5, so the lower perplexity on code data is understandable.</p>
+
+        <hr>
+
+        <h2>A New Dataset of Slangs</h2>
+        <p>One might argue that comparing perplexity of Phi-1.5 on real data is unfair because it was trained to model a synthetic distribution. I agree this is unfair in a similar way as is evaluating OPT on zero-shot benchmarks.</p>
+        <p>But what if we created a new synthetic dataset and evaluated Phi-1.5 model? Would this be fair?</p>
+        <p>I created a new dataset of 120 slangs using GPT-4 (this should be home turf for the Phi-1.5 models). The "question" tag comprised of a sentence such as "In internet lingo, 'GTG' means". The "answer" tag would comprise of their meanings such as "got to go." I tested the Phi-1.5 and Falcon-RW-1B models by measuring their BLEU scores on the completions. The BLEU score for Falcon-RW-1B (0.228) was 40% more than that of Phi-1.5 (0.158). This highlights the importance of "topic selection" in the "Textbooks are all you Need" paradigm. This dataset is available <a href="https://pratyushmaini.github.io/phi-1_5/resources/slangs.jsonl" target="_blank">here</a> for future use.</p>
+
+<pre><code>{"question": "When someone online mentions 'kudos', they are", "answer": "giving praise or recognition."}
+{"question": "In digital forums, 'AFAIK' stands for", "answer": "as far as I know."}
+{"question": "The term 'OOMF' commonly refers to", "answer": "one of my followers or friends."}
+{"question": "On the internet, 'ICYM' is a shorter way to say", "answer": "in case you missed."}
+{"question": "If someone online refers to their 'BFF', they're talking about their", "answer": "best friend forever."}
+{"question": "In web discussions, the acronym 'QOTD' stands for", "answer": "quote of the day."}
+{"question": "The online term 'FTW' is an acronym for", "answer": "for the win."}</code></pre>
+
+        <hr>
+
+        <h2>Evaluations and Their Significance</h2>
+        <ol>
+          <li><strong>Topic Selection:</strong> The common-sense reasoning, language understanding, and knowledge tasks have data from specific topics. If I already had knowledge of these topics, I could potentially ask a language model to generate synthetic data for these topics. The model would then be able to answer questions about these topics. This is not a fair evaluation of the model's capabilities, and this concern is much more nuanced than the prevailing Twitter controversy about "test set leakage." I am not claiming that this is what the authors did, but this may have been a side effect of selecting 20k topics. This makes me wonder what is even the significance of these "zero-shot evaluation" benchmarks when you can curate the topics to be evaluated on. <strong>Indeed, Textbooks are all you need! if you know which exam you are preparing for.</strong></li>
+          <li><strong>Instruction Following:</strong> The authors repeatedly claim that the model gains capabilities for instruction following despite never being explicitly instruction-tuned. However, if the model was pre-trained on synthetic data that was potentially curated to be in the form of instructions, what do these claims even mean? Performance on zero-shot benchmarks can be significantly improved if the model has seen how to follow instructions in pre-training/fine-tuning. But such an opportunity was never given to OPT-1.3B. If evaluated on perplexity, OPT-1.3B model appears to be a significantly more potent model than Phi-1.5. It is possible that OPT models will be more potent than Phi-1.5 models if given this opportunity.</li>
+        </ol>
+
+        <hr>
+
+        <h2>In Closing</h2>
+        <p>While the Phi-1.5 model is undeniably a monumental stride in AI, the context of its benchmarks, training, and evaluations necessitates discernment. The authors provide no information about "topic selection" or "dataset construction" in this paper. It is possible that the pre-training data of Phi-1.5 models already had data in the form of instructions, questions, and answers. Further, it may have had data in very large proportions on topics pertaining to the benchmark test sets. This is concerning and a nuance that can be easily ignored.</p>
+        <p>As we proceed, our evaluations and benchmarks must evolve in tandem, ensuring we compare apples to apples, not oranges. Kudos to the authors for their commendable work and the spirit of open-source, which made my evaluations possible.</p>
+
+        <hr>
+
+        <h2>Citation</h2>
+        <p>If you found this post useful and wish to reference it in your work, you may use the following BibTeX citation:</p>
+<pre><code>@article{maini_phi_1_5,
+  title={Phi-1.5 Model: A Case of Comparing Apples to Oranges?},
+  author={Maini, Pratyush},
+  year={2023},
+  url={https://pratyushmaini.github.io/blog/phi-1-5.html}
+}</code></pre>
+
+      </article>
+
+    </div>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>

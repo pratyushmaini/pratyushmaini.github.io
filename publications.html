@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Pratyush Maini</title>
+  <meta name="description" content="Research publications on memorization, data curation, and safety of foundation models.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;450;500;550;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/assets/img/bear.png">
+  <script src="/js/components.js"></script>
+  <script src="/js/main.js"></script>
+</head>
+<body>
+  <div id="nav-slot"></div>
+
+  <main class="page-content">
+    <div class="container">
+
+      <div class="section-header fade-in">
+        <h1>Publications</h1>
+      </div>
+
+      <!-- Tabs -->
+      <div class="pub-tabs fade-in">
+        <button class="pub-tab active" data-target="tab-selected">Selected</button>
+        <button class="pub-tab" data-target="tab-mem">Memorization</button>
+        <button class="pub-tab" data-target="tab-cur">Data Curation</button>
+        <button class="pub-tab" data-target="tab-others">Others</button>
+        <button class="pub-tab" data-target="tab-all">All</button>
+      </div>
+
+      <!-- ============ SELECTED ============ -->
+      <div class="pub-list pub-section" id="tab-selected">
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">arXiv 2025</span>
+          </div>
+          <h3 class="pub-card__title">Safety Pretraining: Toward the Next Generation of Safe AI</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Sachin Goyal*, Dylan Sam*, Alex Robey, Yash Savani, Yiding Jiang, Andy Zou, Matt Fredrikson, Zachary C. Lipton, J. Zico Kolter</p>
+          <p class="pub-card__tldr">A framework for training AI systems to be inherently safer through specialized pretraining.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2504.16980" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">ACL 2024</span>
+          </div>
+          <h3 class="pub-card__title">Rephrasing the Web: A Recipe for Compute and Data-Efficient Language Modeling</h3>
+          <p class="pub-card__authors">Pratyush Maini, Skyler Seto, He Bai, David Grangier, Yizhe Zhang, Navdeep Jaitly</p>
+          <p class="pub-card__tldr">Paraphrasing web data into Q/A pairs significantly improves language model training efficiency.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://aclanthology.org/2024.acl-long.757" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1752337225097076809" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">CVPR 2024</span>
+            <span class="pub-card__award">Best Paper (DPFM Workshop)</span>
+          </div>
+          <h3 class="pub-card__title">Scaling Laws for Data Filtering &mdash; Data Curation cannot be Compute Agnostic</h3>
+          <p class="pub-card__authors">Sachin Goyal, Pratyush Maini, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter</p>
+          <p class="pub-card__tldr">Training compute-optimal models requires data filtering that scales with available compute.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1778577153107570770" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">NeurIPS 2024</span>
+            <span class="pub-card__award">Oral (Private-NLP Workshop)</span>
+          </div>
+          <h3 class="pub-card__title">LLM Dataset Inference: Did you train on my dataset?</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Hengrui Jia*, Nicolas Papernot, Adam Dziedzic</p>
+          <p class="pub-card__tldr">Black-box detection of whether a dataset was used to train an LLM.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2406.06443" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1800935108670816267" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">COLM 2024</span>
+            <span class="pub-card__award">Oral (Set-LLM Workshop)</span>
+          </div>
+          <h3 class="pub-card__title">TOFU: A Task of Fictitious Unlearning for LLMs</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Zhili Feng*, Avi Schwarzschild*, Zachary C. Lipton, J. Zico Kolter</p>
+          <p class="pub-card__tldr">Benchmarking machine unlearning methods for large language models.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://locuslab.github.io/tofu/" target="_blank">Website</a>
+            <a class="pub-link" href="https://x.com/_akhaliq/status/1745643293839327268" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">ICML 2023</span>
+          </div>
+          <h3 class="pub-card__title">Can Neural Network Memorization Be Localized?</h3>
+          <p class="pub-card__authors">Pratyush Maini, Michael C. Mozer, Hanie Sedghi, Zachary C. Lipton, J. Zico Kolter, Chiyuan Zhang</p>
+          <p class="pub-card__tldr">Individual neurons and layers do not solely determine what a neural network memorizes.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://pratyushmaini.github.io/mem_web/" target="_blank">Website</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1684611469407883264" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div>
+            <span class="pub-card__venue">ICLR 2021</span>
+            <span class="pub-card__award">Spotlight</span>
+          </div>
+          <h3 class="pub-card__title">Dataset Inference: Ownership Resolution in Machine Learning</h3>
+          <p class="pub-card__authors">Pratyush Maini, Mohammad Yaghini, Nicolas Papernot</p>
+          <p class="pub-card__tldr">First work on dataset inference: determining if a dataset was used for training.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://openreview.net/forum?id=hvdKKV2yt7T" target="_blank">Paper</a>
+            <a class="pub-link" href="https://slideslive.com/38940925" target="_blank">Video</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ============ MEMORIZATION ============ -->
+      <div class="pub-list pub-section hidden" id="tab-mem">
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span></div>
+          <h3 class="pub-card__title">Memorization Sinks: Isolating Memorization during LLM Training</h3>
+          <p class="pub-card__authors">Gaurav R. Ghosal, Pratyush Maini, Aditi Raghunathan</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2507.09937" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/gaurav_ghosal/status/1945867641283031098" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span><span class="pub-card__award">Oral (Dig-BUGS)</span></div>
+          <h3 class="pub-card__title">Unlocking Post-hoc Dataset Inference with Synthetic Data</h3>
+          <p class="pub-card__authors">Bihe Zhao, Pratyush Maini, Franziska Boenisch, Adam Dziedzic</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2506.15271" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span></div>
+          <h3 class="pub-card__title">STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings</h3>
+          <p class="pub-card__authors">Saksham Rastogi, Pratyush Maini, Danish Pruthi</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2504.13416" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1945546473942519854" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">OpenUnlearning: Accelerating LLM Unlearning via Unified Benchmarking of Methods and Metrics</h3>
+          <p class="pub-card__authors">Vineeth Dorna, Anmol Mekala, Wenlong Zhao, Andrew McCallum, Zachary C. Lipton, J. Zico Kolter, Pratyush Maini</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2506.12618" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1901641900202831905" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">Workshop 2025</span><span class="pub-card__award">Oral (MemFM)</span></div>
+          <h3 class="pub-card__title">MAGIC: Diffusion Model Memorization Auditing via Generative Image Compression</h3>
+          <p class="pub-card__authors">Gunjan Dhanuka, Sumukh K. Aithal, Avi Schwarzschild, Zhili Feng, J. Zico Kolter, Zachary C. Lipton, Pratyush Maini</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR Blogpost 2025</span></div>
+          <h3 class="pub-card__title">Reassessing EMNLP 2024's Best Paper: Does Divergence-Based Calibration for MIAs Hold Up?</h3>
+          <p class="pub-card__authors">Pratyush Maini, Anshuman Suri</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1861471365775401022" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span><span class="pub-card__award">Oral (Private-NLP)</span></div>
+          <h3 class="pub-card__title">LLM Dataset Inference: Did you train on my dataset?</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Hengrui Jia*, Nicolas Papernot, Adam Dziedzic</p>
+          <p class="pub-card__tldr">Black-box detection of whether a dataset was used to train an LLM.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2406.06443" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span><span class="pub-card__award">Best Paper (CONDA)</span></div>
+          <h3 class="pub-card__title">Rethinking LLM Memorization through the Lens of Adversarial Compression</h3>
+          <p class="pub-card__authors">Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1783572891759702442" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span></div>
+          <h3 class="pub-card__title">Understanding Hallucinations in Diffusion Models through Mode Interpolation</h3>
+          <p class="pub-card__authors">Sumukh K. Aithal, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://x.com/sumukhaithal6/status/1801682911349063966" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">COLM 2024</span><span class="pub-card__award">Oral (Set-LLM)</span></div>
+          <h3 class="pub-card__title">TOFU: A Task of Fictitious Unlearning for LLMs</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Zhili Feng*, Avi Schwarzschild*, Zachary C. Lipton, J. Zico Kolter</p>
+          <p class="pub-card__tldr">Benchmarking machine unlearning methods for large language models.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://locuslab.github.io/tofu/" target="_blank">Website</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2023</span></div>
+          <h3 class="pub-card__title">Can Neural Network Memorization Be Localized?</h3>
+          <p class="pub-card__authors">Pratyush Maini, Michael C. Mozer, Hanie Sedghi, Zachary C. Lipton, J. Zico Kolter, Chiyuan Zhang</p>
+          <p class="pub-card__tldr">Individual neurons and layers do not solely determine what a neural network memorizes.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://pratyushmaini.github.io/mem_web/" target="_blank">Website</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR 2021</span><span class="pub-card__award">Spotlight</span></div>
+          <h3 class="pub-card__title">Dataset Inference: Ownership Resolution in Machine Learning</h3>
+          <p class="pub-card__authors">Pratyush Maini, Mohammad Yaghini, Nicolas Papernot</p>
+          <p class="pub-card__tldr">First work on dataset inference: determining if a dataset was used for training.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://openreview.net/forum?id=hvdKKV2yt7T" target="_blank">Paper</a>
+            <a class="pub-link" href="https://slideslive.com/38940925" target="_blank">Video</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ============ DATA CURATION ============ -->
+      <div class="pub-list pub-section hidden" id="tab-cur">
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-scale Pretraining</h3>
+          <p class="pub-card__authors">Pratyush Maini, Vineeth Dorna, Parth Doshi, Aldo Carranza, Fan Pan, Jack Urbanek, Paul Burstein, Alex Fang, Alvin Deng, Amro Abbas, Brett Larsen, Cody Blakeney, Charvi Bannur, Christina Baek, Darren Teh, David Schwab, Haakon Mongstad, Haoli Yin, Josh Wills, Kaleigh Mentzer, Luke Merrick, Ricardo Monti, Rishabh Adiga, Siddharth Joshi, Spandan Das, Zhengping Wang, Bogdan Gaza, Ari Morcos, Matthew Leavitt</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2508.10975" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1957456720265154752" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">Safety Pretraining: Toward the Next Generation of Safe AI</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Sachin Goyal*, Dylan Sam*, Alex Robey, Yash Savani, Yiding Jiang, Andy Zou, Matt Fredrikson, Zachary C. Lipton, J. Zico Kolter</p>
+          <p class="pub-card__tldr">A framework for training AI systems to be inherently safer through specialized pretraining.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2504.16980" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR Blogpost 2025</span></div>
+          <h3 class="pub-card__title">Peeking Behind Closed Doors: Risks of LLM Evaluation by Private Data Curators</h3>
+          <p class="pub-card__authors">Harshay Bansal, Pratyush Maini</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="/blog/risks-private-evals.html">Read</a>
+            <a class="pub-link" href="https://x.com/hbXNov/status/1861826049086201970" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ACL 2024</span></div>
+          <h3 class="pub-card__title">Rephrasing the Web: A Recipe for Compute and Data-Efficient Language Modeling</h3>
+          <p class="pub-card__authors">Pratyush Maini, Skyler Seto, He Bai, David Grangier, Yizhe Zhang, Navdeep Jaitly</p>
+          <p class="pub-card__tldr">Paraphrasing web data into Q/A pairs significantly improves language model training efficiency.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://aclanthology.org/2024.acl-long.757" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">CVPR 2024</span><span class="pub-card__award">Best Paper (DPFM Workshop)</span></div>
+          <h3 class="pub-card__title">Scaling Laws for Data Filtering &mdash; Data Curation cannot be Compute Agnostic</h3>
+          <p class="pub-card__authors">Sachin Goyal, Pratyush Maini, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter</p>
+          <p class="pub-card__tldr">Training compute-optimal models requires data filtering that scales with available compute.</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1778577153107570770" target="_blank">Thread</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR 2024</span><span class="pub-card__award">Oral (Datacomp)</span></div>
+          <h3 class="pub-card__title">T-MARS: Improving Visual Representations by Circumventing Text Feature Learning</h3>
+          <p class="pub-card__authors">Pratyush Maini, Sachin Goyal, Zachary C. Lipton, J. Zico Kolter, Aditi Raghunathan</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2307.03132" target="_blank">Paper</a>
+            <a class="pub-link" href="https://tmars-clip.github.io/" target="_blank">Website</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2022</span><span class="pub-card__award">Best Paper Nominee; Oral (SCIS)</span></div>
+          <h3 class="pub-card__title">Characterizing Datapoints via Second-Split Forgetting</h3>
+          <p class="pub-card__authors">Pratyush Maini, Saurabh Garg, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://openreview.net/forum?id=yKDKNzjHg8N" target="_blank">Paper</a>
+            <a class="pub-link" href="https://x.com/pratyushmaini/status/1597594267702394882" target="_blank">Thread</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ============ OTHERS ============ -->
+      <div class="pub-list pub-section hidden" id="tab-others">
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">EMNLP 2023</span></div>
+          <h3 class="pub-card__title">Model-tuning via Prompts Makes NLP Models Adversarially Robust</h3>
+          <p class="pub-card__authors">Mrigank Raman, Pratyush Maini, J. Zico Kolter, Zachary C. Lipton, Danish Pruthi</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/2303.07320" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">UAI 2022</span></div>
+          <h3 class="pub-card__title">Perturbation Type Categorization for Multiple l_p Bounded Adversarial Robustness</h3>
+          <p class="pub-card__authors">Pratyush Maini, Xinyun Chen, Bo Li, Dawn Song</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://openreview.net/pdf?id=Oe2XI-Aft-k" target="_blank">Paper</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2020</span></div>
+          <h3 class="pub-card__title">Adversarial Robustness Against the Union of Multiple Perturbation Models</h3>
+          <p class="pub-card__authors">Pratyush Maini, Eric Wong, J. Zico Kolter</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://arxiv.org/abs/1909.04068" target="_blank">Paper</a>
+            <a class="pub-link" href="https://github.com/locuslab/robust_union" target="_blank">Code</a>
+            <a class="pub-link" href="https://slideslive.com/38928141" target="_blank">Video</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">CVPR 2021</span></div>
+          <h3 class="pub-card__title">Data-free Model Extraction</h3>
+          <p class="pub-card__authors">Jean-Baptiste Truong*, Pratyush Maini*, Robert J. Walls, Nicolas Papernot</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://github.com/cake-lab/datafree-model-extraction" target="_blank">Code</a>
+          </div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">EMNLP 2020</span></div>
+          <h3 class="pub-card__title">Why and When Should You Pool? Analyzing Pooling in Recurrent Architectures</h3>
+          <p class="pub-card__authors">Pratyush Maini, Keshav Kolluru, Danish Pruthi, Mausam</p>
+          <div class="pub-card__links">
+            <a class="pub-link" href="https://www.aclweb.org/anthology/2020.findings-emnlp.410" target="_blank">Paper</a>
+            <a class="pub-link" href="https://github.com/dair-iitd/PoolingAnalysis" target="_blank">Code</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ============ ALL ============ -->
+      <div class="pub-list pub-section hidden" id="tab-all">
+
+        <!-- 2025 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-scale Pretraining</h3>
+          <p class="pub-card__authors">Pratyush Maini, Vineeth Dorna, Parth Doshi, et al.</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2508.10975" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">Safety Pretraining: Toward the Next Generation of Safe AI</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Sachin Goyal*, Dylan Sam*, et al.</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2504.16980" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span></div>
+          <h3 class="pub-card__title">Memorization Sinks: Isolating Memorization during LLM Training</h3>
+          <p class="pub-card__authors">Gaurav R. Ghosal, Pratyush Maini, Aditi Raghunathan</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2507.09937" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span><span class="pub-card__award">Oral (Dig-BUGS)</span></div>
+          <h3 class="pub-card__title">Unlocking Post-hoc Dataset Inference with Synthetic Data</h3>
+          <p class="pub-card__authors">Bihe Zhao, Pratyush Maini, Franziska Boenisch, Adam Dziedzic</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2506.15271" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2025</span></div>
+          <h3 class="pub-card__title">STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings</h3>
+          <p class="pub-card__authors">Saksham Rastogi, Pratyush Maini, Danish Pruthi</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2504.13416" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">arXiv 2025</span></div>
+          <h3 class="pub-card__title">OpenUnlearning: Accelerating LLM Unlearning via Unified Benchmarking</h3>
+          <p class="pub-card__authors">Vineeth Dorna, Anmol Mekala, et al., Pratyush Maini</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2506.12618" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">Workshop 2025</span><span class="pub-card__award">Oral (MemFM)</span></div>
+          <h3 class="pub-card__title">MAGIC: Diffusion Model Memorization Auditing via Generative Image Compression</h3>
+          <p class="pub-card__authors">Gunjan Dhanuka, Sumukh K. Aithal, et al., Pratyush Maini</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR Blogpost 2025</span></div>
+          <h3 class="pub-card__title">Reassessing EMNLP 2024's Best Paper</h3>
+          <p class="pub-card__authors">Pratyush Maini, Anshuman Suri</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR Blogpost 2025</span></div>
+          <h3 class="pub-card__title">Peeking Behind Closed Doors: Risks of LLM Evaluation by Private Data Curators</h3>
+          <p class="pub-card__authors">Harshay Bansal, Pratyush Maini</p>
+          <div class="pub-card__links"><a class="pub-link" href="/blog/risks-private-evals.html">Read</a></div>
+        </article>
+
+        <!-- 2024 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span><span class="pub-card__award">Oral (Private-NLP)</span></div>
+          <h3 class="pub-card__title">LLM Dataset Inference: Did you train on my dataset?</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Hengrui Jia*, Nicolas Papernot, Adam Dziedzic</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2406.06443" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span><span class="pub-card__award">Best Paper (CONDA)</span></div>
+          <h3 class="pub-card__title">Rethinking LLM Memorization through the Lens of Adversarial Compression</h3>
+          <p class="pub-card__authors">Avi Schwarzschild, Zhili Feng, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2024</span></div>
+          <h3 class="pub-card__title">Understanding Hallucinations in Diffusion Models through Mode Interpolation</h3>
+          <p class="pub-card__authors">Sumukh K. Aithal, Pratyush Maini, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">COLM 2024</span><span class="pub-card__award">Oral (Set-LLM)</span></div>
+          <h3 class="pub-card__title">TOFU: A Task of Fictitious Unlearning for LLMs</h3>
+          <p class="pub-card__authors">Pratyush Maini*, Zhili Feng*, Avi Schwarzschild*, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://locuslab.github.io/tofu/" target="_blank">Website</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ACL 2024</span></div>
+          <h3 class="pub-card__title">Rephrasing the Web: A Recipe for Compute and Data-Efficient Language Modeling</h3>
+          <p class="pub-card__authors">Pratyush Maini, Skyler Seto, He Bai, David Grangier, Yizhe Zhang, Navdeep Jaitly</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://aclanthology.org/2024.acl-long.757" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">CVPR 2024</span><span class="pub-card__award">Best Paper (DPFM)</span></div>
+          <h3 class="pub-card__title">Scaling Laws for Data Filtering</h3>
+          <p class="pub-card__authors">Sachin Goyal, Pratyush Maini, Zachary C. Lipton, Aditi Raghunathan, J. Zico Kolter</p>
+          <div class="pub-card__links"></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR 2024</span><span class="pub-card__award">Oral (Datacomp)</span></div>
+          <h3 class="pub-card__title">T-MARS: Improving Visual Representations by Circumventing Text Feature Learning</h3>
+          <p class="pub-card__authors">Pratyush Maini, Sachin Goyal, Zachary C. Lipton, J. Zico Kolter, Aditi Raghunathan</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://tmars-clip.github.io/" target="_blank">Website</a></div>
+        </article>
+
+        <!-- 2023 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2023</span></div>
+          <h3 class="pub-card__title">Can Neural Network Memorization Be Localized?</h3>
+          <p class="pub-card__authors">Pratyush Maini, Michael C. Mozer, Hanie Sedghi, Zachary C. Lipton, J. Zico Kolter, Chiyuan Zhang</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://pratyushmaini.github.io/mem_web/" target="_blank">Website</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">EMNLP 2023</span></div>
+          <h3 class="pub-card__title">Model-tuning via Prompts Makes NLP Models Adversarially Robust</h3>
+          <p class="pub-card__authors">Mrigank Raman, Pratyush Maini, J. Zico Kolter, Zachary C. Lipton, Danish Pruthi</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/2303.07320" target="_blank">Paper</a></div>
+        </article>
+
+        <!-- 2022 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">NeurIPS 2022</span><span class="pub-card__award">Best Paper Nominee; Oral</span></div>
+          <h3 class="pub-card__title">Characterizing Datapoints via Second-Split Forgetting</h3>
+          <p class="pub-card__authors">Pratyush Maini, Saurabh Garg, Zachary C. Lipton, J. Zico Kolter</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://openreview.net/forum?id=yKDKNzjHg8N" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">UAI 2022</span></div>
+          <h3 class="pub-card__title">Perturbation Type Categorization for Multiple l_p Bounded Adversarial Robustness</h3>
+          <p class="pub-card__authors">Pratyush Maini, Xinyun Chen, Bo Li, Dawn Song</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://openreview.net/pdf?id=Oe2XI-Aft-k" target="_blank">Paper</a></div>
+        </article>
+
+        <!-- 2021 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICLR 2021</span><span class="pub-card__award">Spotlight</span></div>
+          <h3 class="pub-card__title">Dataset Inference: Ownership Resolution in Machine Learning</h3>
+          <p class="pub-card__authors">Pratyush Maini, Mohammad Yaghini, Nicolas Papernot</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://openreview.net/forum?id=hvdKKV2yt7T" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">CVPR 2021</span></div>
+          <h3 class="pub-card__title">Data-free Model Extraction</h3>
+          <p class="pub-card__authors">Jean-Baptiste Truong*, Pratyush Maini*, Robert J. Walls, Nicolas Papernot</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://github.com/cake-lab/datafree-model-extraction" target="_blank">Code</a></div>
+        </article>
+
+        <!-- 2020 -->
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">ICML 2020</span></div>
+          <h3 class="pub-card__title">Adversarial Robustness Against the Union of Multiple Perturbation Models</h3>
+          <p class="pub-card__authors">Pratyush Maini, Eric Wong, J. Zico Kolter</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://arxiv.org/abs/1909.04068" target="_blank">Paper</a></div>
+        </article>
+
+        <article class="pub-card fade-in">
+          <div><span class="pub-card__venue">EMNLP 2020</span></div>
+          <h3 class="pub-card__title">Why and When Should You Pool? Analyzing Pooling in Recurrent Architectures</h3>
+          <p class="pub-card__authors">Pratyush Maini, Keshav Kolluru, Danish Pruthi, Mausam</p>
+          <div class="pub-card__links"><a class="pub-link" href="https://www.aclweb.org/anthology/2020.findings-emnlp.410" target="_blank">Paper</a></div>
+        </article>
+
+      </div>
+
+    </div>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>
