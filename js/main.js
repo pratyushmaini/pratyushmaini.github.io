@@ -59,6 +59,42 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // --- Research Highlights arch expand/collapse ---
+  document.querySelectorAll('.arch').forEach(arch => {
+    const btn = arch.querySelector('.arch__cta');
+    const panelId = btn ? btn.getAttribute('aria-controls') : null;
+    const panel = panelId ? document.getElementById(panelId) : null;
+
+    function toggle() {
+      if (!panel) return;
+      const isOpen = !panel.hidden;
+      // Close all panels and deactivate arches
+      document.querySelectorAll('.arch-panel').forEach(p => p.hidden = true);
+      document.querySelectorAll('.arch').forEach(a => a.classList.remove('active'));
+      document.querySelectorAll('.arch__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
+
+      if (!isOpen) {
+        panel.hidden = false;
+        arch.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+        // Scroll panel into view
+        setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+      }
+    }
+
+    arch.addEventListener('click', toggle);
+  });
+
+  // Close buttons on panels
+  document.querySelectorAll('.arch-panel__close').forEach(closeBtn => {
+    closeBtn.addEventListener('click', () => {
+      const panel = closeBtn.closest('.arch-panel');
+      panel.hidden = true;
+      document.querySelectorAll('.arch').forEach(a => a.classList.remove('active'));
+      document.querySelectorAll('.arch__cta').forEach(b => b.setAttribute('aria-expanded', 'false'));
+    });
+  });
+
   // --- Mentee image fallback ---
   document.querySelectorAll('.mentee-avatar img').forEach(img => {
     img.addEventListener('error', () => {

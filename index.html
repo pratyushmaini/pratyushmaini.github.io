@@ -90,6 +90,114 @@
         </p>
       </section>
 
+      <!-- Research Highlights -->
+      <section class="highlights fade-in">
+        <h1 class="highlights__title">Research Highlights</h1>
+        <div class="arches">
+
+          <!-- Arch 1: Safety -->
+          <div class="arch arch--safety" data-arch="safety">
+            <div class="arch__inner">
+              <div class="arch__label">01</div>
+              <h2 class="arch__heading">Redefining AI Safety from the Ground Up</h2>
+              <p class="arch__tagline">If you care about safety, it must be native to the model.</p>
+              <button class="arch__cta" aria-expanded="false" aria-controls="panel-safety">Explore &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Arch 2: Unlearning -->
+          <div class="arch arch--unlearn" data-arch="unlearn">
+            <div class="arch__inner">
+              <div class="arch__label">02</div>
+              <h2 class="arch__heading">Setting the Standard for Machine Unlearning</h2>
+              <p class="arch__tagline">Created the most widely adopted benchmark for LLM unlearning.</p>
+              <button class="arch__cta" aria-expanded="false" aria-controls="panel-unlearn">Explore &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Arch 3: Data -->
+          <div class="arch arch--data" data-arch="data">
+            <div class="arch__inner">
+              <div class="arch__label">03</div>
+              <h2 class="arch__heading">Rephrasing the Web &mdash; Now an Industry Standard</h2>
+              <p class="arch__tagline">Pioneered synthetic data pretraining, now used by every major lab.</p>
+              <button class="arch__cta" aria-expanded="false" aria-controls="panel-data">Explore &rarr;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expanded panels (shown below arches) -->
+        <div class="arch-panels">
+
+          <!-- Panel 1: Safety -->
+          <div class="arch-panel" id="panel-safety" hidden>
+            <button class="arch-panel__close" aria-label="Close">&times;</button>
+            <h3>Redefining AI Safety from the Ground Up</h3>
+            <p>I introduced <strong>Safety Pretraining</strong> &mdash; embedding safety directly into the pretraining process rather than bolting it on after. Safety-pretrained models reduce attack success rates from 38.8% to 8.3% with zero performance degradation, and remain robust even after downstream fine-tuning.</p>
+
+            <h4>Industry Adoption</h4>
+            <ul class="adoption-list">
+              <li><strong>OpenAI</strong> now has a dedicated "Pretraining Safety" research team</li>
+              <li><strong>Anthropic</strong> published "Enhancing Model Safety through Pretraining Data Filtering" &mdash; <a href="https://alignment.anthropic.com/2025/pretraining-data-filtering/" target="_blank">alignment.anthropic.com</a></li>
+              <li><strong>UK AI Safety Institute + EleutherAI</strong> built on the same principle in "Deep Ignorance" &mdash; <a href="https://deepignorance.ai/" target="_blank">deepignorance.ai</a></li>
+              <li><strong>Cambridge / Oxford / Geodesic Research</strong> followed with "Alignment Pretraining"</li>
+            </ul>
+
+            <h4>Papers</h4>
+            <ul class="paper-list">
+              <li><a href="https://arxiv.org/abs/2504.16980" target="_blank">Safety Pretraining: Toward the Next Generation of Safe AI</a> &mdash; <strong>NeurIPS 2025</strong></li>
+              <li><a href="https://arxiv.org/abs/2601.07087" target="_blank">When Should We Introduce Safety Interventions During Pretraining?</a> &mdash; ArXiv 2026</li>
+              <li><a href="https://arxiv.org/abs/2507.09937" target="_blank">Memorization Sinks: Isolating Memorization during LLM Training</a> &mdash; <strong>ICML 2025</strong></li>
+              <li><a href="https://arxiv.org/abs/2307.09542" target="_blank">Can Neural Network Memorization Be Localized?</a> &mdash; <strong>ICML 2023</strong></li>
+            </ul>
+          </div>
+
+          <!-- Panel 2: Unlearning -->
+          <div class="arch-panel" id="panel-unlearn" hidden>
+            <button class="arch-panel__close" aria-label="Close">&times;</button>
+            <h3>Setting the Standard for Machine Unlearning</h3>
+            <p>TOFU became the de facto benchmark for evaluating whether LLMs can truly forget training data &mdash; used across dozens of follow-up works and integrated into <strong>OpenUnlearning</strong>, a unified framework spanning 12+ methods, 10+ metrics, and 450+ models. My work on <strong>Adversarial Compression Ratio (ACR)</strong> introduced an information-theoretic measure that exposes "hidden" memorization invisible to prior metrics, and is now being applied to copyright resolution and diffusion model auditing.</p>
+
+            <h4>Papers</h4>
+            <ul class="paper-list">
+              <li><a href="https://arxiv.org/abs/2401.06121" target="_blank">TOFU: A Task of Fictitious Unlearning</a> &mdash; <strong>COLM 2024</strong>, ICML Workshop Oral</li>
+              <li><a href="https://arxiv.org/abs/2506.12618" target="_blank">OpenUnlearning: Unified Benchmarking of Methods and Metrics</a> &mdash; <strong>NeurIPS 2025</strong></li>
+              <li><a href="https://arxiv.org/abs/2404.15146" target="_blank">Rethinking LLM Memorization through the Lens of Adversarial Compression</a> &mdash; <strong>NeurIPS 2024</strong>, Best Paper at ACL Workshop</li>
+              <li>MAGIC: Diffusion Model Memorization Auditing via Generative Image Compression &mdash; Oral at ICML Workshop 2025</li>
+            </ul>
+          </div>
+
+          <!-- Panel 3: Data -->
+          <div class="arch-panel" id="panel-data" hidden>
+            <button class="arch-panel__close" aria-label="Close">&times;</button>
+            <h3>Rephrasing the Web &mdash; Now an Industry Standard</h3>
+            <p>In 2024, I proposed that LLMs should be trained on synthetic rephrases of web data &mdash; the same content rewritten for clarity and structure. <strong>Rephrasing the Web (WRAP)</strong> demonstrated a 3&times; training speedup with no quality loss. Within a year, this became standard practice across the industry.</p>
+
+            <h4>Industry Adoption</h4>
+            <ul class="adoption-list">
+              <li><strong>NVIDIA</strong> &mdash; Nemotron-CC (100K+ HuggingFace downloads) directly adopts WRAP's Wikipedia-style rephrasing prompt &mdash; <a href="https://huggingface.co/datasets/nvidia/Nemotron-CC" target="_blank">huggingface.co</a></li>
+              <li><strong>Microsoft</strong> &mdash; Phi-4 Technical Report uses WRAP's Q&amp;A extraction technique as a core data pipeline step</li>
+              <li><strong>Moonshot AI</strong> &mdash; Kimi K2 Technical Report implements auto-regressive chunk-wise rephrasing, building directly on WRAP</li>
+              <li><strong>xAI / Grok</strong> &mdash; Elon Musk announced (36.7M views) that Grok would "rewrite the entire corpus of human knowledge" and retrain &mdash; the WRAP paradigm at planetary scale</li>
+            </ul>
+
+            <h4>Papers</h4>
+            <ul class="paper-list">
+              <li><a href="https://arxiv.org/abs/2401.16380" target="_blank">Rephrasing the Web: A Recipe for Compute and Data-Efficient Language Modeling</a> &mdash; <strong>ACL 2024</strong></li>
+              <li><a href="https://arxiv.org/abs/2508.10975" target="_blank">BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-Scale Pretraining</a> &mdash; ArXiv 2025</li>
+              <li><a href="https://arxiv.org/abs/2307.03132" target="_blank">T-MARS: Improving Visual Representations by Circumventing Text Feature Learning</a> &mdash; <strong>ICLR 2024</strong>, ICCV Workshop Oral</li>
+              <li><a href="https://arxiv.org/abs/2404.07177" target="_blank">Scaling Laws for Data Filtering &mdash; Data Curation Cannot be Compute Agnostic</a> &mdash; <strong>CVPR 2024</strong>, Best Paper at ICML Workshop</li>
+              <li><a href="https://arxiv.org/abs/2104.10706" target="_blank">Dataset Inference: Ownership Resolution in Machine Learning</a> &mdash; <strong>ICLR 2021 Spotlight</strong></li>
+              <li><a href="https://arxiv.org/abs/2406.06443" target="_blank">LLM Dataset Inference: Did You Train on My Dataset?</a> &mdash; <strong>NeurIPS 2024</strong></li>
+              <li><a href="https://arxiv.org/abs/2504.13416" target="_blank">STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings</a> &mdash; <strong>ICML 2025</strong></li>
+            </ul>
+
+            <p class="panel-note">This research led me to co-found <strong><a href="http://www.datologyai.com" target="_blank">Datology AI</a></strong>, a 40+ member industry lab dedicated to data curation for foundation models.</p>
+          </div>
+
+        </div>
+      </section>
+
       <!-- Collab -->
       <div class="collab-card fade-in">
         <strong>Collaborate?</strong> I am always excited to exchange research perspectives and hop on to new research endeavors. If you are interested, reach out via email!
